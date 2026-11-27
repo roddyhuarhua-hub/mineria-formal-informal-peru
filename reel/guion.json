@@ -1,6 +1,6 @@
 {
   "titulo": "Minería formal e informal: ¿qué dicen los datos?",
-  "fuente": "MINEM, INGEMMET, INEI (ENAHO 2022-24)",
+  "fuente": "MINEM, INGEMMET, INEI (ENAHO 2022-24), PNUD",
   "escenas": [
     {
       "frase": "Se dice que la minería formal trae desarrollo y que la informal solo deja daño. Quise comprobarlo con datos, sin forzar la respuesta.",
@@ -45,10 +45,17 @@
       "dato": "tablas/casos_emblematicos_sin_ciudades.csv (sin Lima, Callao, Cajamarca ciudad ni Puerto Maldonado): oro informal EsSalud -10,7*, seguro -9,9*, pobreza -0,1; gran minería sin diferencias claras"
     },
     {
+      "frase": "Y si miramos el desarrollo humano, no solo el ingreso, el contraste crece. Según el PNUD, los distritos de oro informal tienen cinco puntos menos de desarrollo humano que sus vecinos: se vive un año y medio menos y se estudia un año menos. Los de gran minería están igual, y los de minería formal, siete puntos arriba.",
+      "cifra": "-5 puntos",
+      "etiqueta": "de desarrollo humano en zonas de oro informal",
+      "imagen": "recursos/escena_7.png",
+      "dato": "tablas/idh_por_grupo.csv 2024, mismo departamento: oro informal IDH -0,053*, esperanza de vida -1,45*, educación -0,97*; gran minería -0,002; solo formal +0,068*"
+    },
+    {
       "frase": "Los datos no confirman el discurso fácil. Para relaciones comunitarias, la lección es mirar el territorio, no la etiqueta. Todo el análisis está en mi GitHub.",
       "cifra": "GitHub",
       "etiqueta": "notebook, datos y cuadros abiertos",
-      "imagen": "recursos/escena_7.png",
+      "imagen": "recursos/escena_8.png",
       "dato": "README"
     }
   ]

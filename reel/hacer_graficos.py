@@ -35,10 +35,10 @@ def guardar(fig, n, rect=(0.03, 0.03, 0.97, 0.86)):
 def nombre(g):
     return {"Formal + informal": "Ambas"}.get(g, g)
 
-# 1 y 7: mapa
+# 1 y 8: mapa
 geo = gpd.read_file(BASE / "insumos" / "limites" / "distritos.geojson").rename(columns={"IDDIST": "ubigeo"})
 g = geo.merge(dist[["ubigeo", "grupo"]], on="ubigeo", how="left").fillna({"grupo": "Sin minería"})
-for n in (1, 7):
+for n in (1, 8):
     fig, ax = plt.subplots(figsize=(10, 7.6), dpi=100)
     fondo = {"Sin minería": "#eeeeee", "Presencia menor": "#cfcfcf"}
     for k in ["Sin minería", "Presencia menor", "Solo informal", "Solo formal", "Formal + informal"]:
@@ -127,4 +127,24 @@ ax.legend(handles=[Patch(color=COLOR["Solo formal"], label="Gran minería"),
 fig.text(0.05, 0.03, "* = diferencia clara. Sin Lima, Cajamarca ciudad ni Puerto Maldonado.", fontsize=16, color=TINTA2)
 fig.subplots_adjust(top=0.72, bottom=0.1, left=0.04, right=0.98)
 fig.savefig(SAL / "escena_6.png", dpi=100, facecolor="white"); plt.close(fig)
+
+# 7: IDH del PNUD 2024, frente a distritos sin minería del mismo departamento
+I = pd.read_csv(T / "idh_por_grupo.csv")
+I = I[(I.anio == 2024) & (I.variable == "idh")].set_index("grupo")
+F7 = [("Solo formal", "Solo formal", COLOR["Solo formal"]), ("Gran minería", "Gran minería\n(9 sedes)", COLOR["Solo formal"]),
+      ("Oro informal", "Oro informal\n(29 distritos)", COLOR["Solo informal"])]
+fig, ax = lienzo("Desarrollo humano (IDH, PNUD 2024)")
+for y, (k, et, col) in enumerate(F7[::-1]):
+    d, sig = I.loc[k, "dif_mismo_departamento"] * 100, I.loc[k, "p_valor"] < 0.05
+    ax.barh(y, d, height=0.55, color=col, alpha=1 if sig else 0.35)
+    txt = (f"{d:+.0f}" if round(d) else "0") + (" *" if sig else "")
+    ax.text(d + (0.4 if d >= 0 else -0.4), y, txt, va="center", ha="left" if d >= 0 else "right",
+            fontsize=30, fontweight="bold" if sig else "normal", color=TINTA if sig else TINTA2)
+ax.set_yticks(range(3), [et for _, et, _ in F7[::-1]], fontsize=22)
+ax.axvline(0, color="#888888", lw=1.5); ax.set_xticks([]); ax.set_xlim(-9, 10)
+for sp in ax.spines.values(): sp.set_visible(False)
+fig.text(0.05, 0.84, "Puntos frente a distritos sin minería del mismo departamento", fontsize=19, color=TINTA2)
+fig.text(0.05, 0.03, "* = diferencia clara. IDH × 100. Sin Lima ni Callao.", fontsize=16, color=TINTA2)
+fig.subplots_adjust(top=0.78, bottom=0.1, left=0.3, right=0.97)
+fig.savefig(SAL / "escena_7.png", dpi=100, facecolor="white"); plt.close(fig)
 print("ok")

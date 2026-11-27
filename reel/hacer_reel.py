@@ -97,7 +97,7 @@ def transcribir(whisper, wav, palabras=False):
     return texto, [(w.start, w.end, w.word.strip()) for s in segmentos for w in s.words]
 
 
-def narrar(escenas, ref, ref_texto, modelo_tts, device, whisper, carpeta):
+def narrar(escenas, ref, ref_texto, modelo_tts, device, whisper, carpeta, solo=None):
     import torch
     from qwen_tts import Qwen3TTSModel
 
@@ -109,6 +109,11 @@ def narrar(escenas, ref, ref_texto, modelo_tts, device, whisper, carpeta):
 
     audios = []
     for i, e in enumerate(escenas, 1):
+        ya = carpeta / f"escena_{i}.wav"
+        if solo and i not in solo and ya.exists():
+            print(f"  escena {i}: uso la narración que ya existe")
+            audios.append(sf.read(str(ya), dtype="float32")[0])
+            continue
         for intento in range(1, 4):
             t0 = time.time()
             wavs, sr = tts.generate_voice_clone(text=e["frase"], language="Spanish", voice_clone_prompt=prompt)
@@ -419,6 +424,8 @@ def main():
     p.add_argument("--prueba", action="store_true", help="sin modelos: tono de relleno para probar el video")
     p.add_argument("--velocidad", type=float, default=1.0, help="1.1 = 10 %% más rápido, sin cambiar el tono")
     p.add_argument("--musica", help="archivo de música de fondo (por ejemplo musica/bach_preludio_do.wav)")
+    p.add_argument("--solo", type=int, nargs="+",
+                   help="narra solo estas escenas (por ejemplo --solo 7) y reutiliza escena_N.wav de las demás")
     p.add_argument("--rehacer-video", action="store_true",
                    help="usa la narración ya hecha (escena_*.wav y reel.wav) y solo rearma subtítulos y video")
     args = p.parse_args()
@@ -447,7 +454,7 @@ def main():
         ref = preparar_referencia(args.voz, carpeta)
         ref_texto = transcribir(whisper, ref)
         print(f"Tu grabación dice: «{ref_texto}»")
-        narradas = narrar(escenas, ref, ref_texto, args.tts, args.device, whisper, carpeta)
+        narradas = narrar(escenas, ref, ref_texto, args.tts, args.device, whisper, carpeta, args.solo)
         audio, tiempos = unir([acelerar(a, args.velocidad, carpeta) for a in narradas], carpeta)
         _, oidas = transcribir(whisper, audio, palabras=True)
         palabras = alinear_con_guion(escenas, tiempos, oidas)
