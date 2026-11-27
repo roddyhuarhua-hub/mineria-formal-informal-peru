@@ -1,0 +1,476 @@
+tema,indicador,variable,grupo,nivel_economico,valor,observaciones,distritos
+Economía,Pobreza monetaria (% personas),pobre,Formal + informal,Q1 más pobre,57.108,191,5
+Economía,Pobreza monetaria (% personas),pobre,Formal + informal,Q2,32.926,194,7
+Economía,Pobreza monetaria (% personas),pobre,Formal + informal,Q3,35.486,510,11
+Economía,Pobreza monetaria (% personas),pobre,Formal + informal,Q4,42.845,227,4
+Economía,Pobreza monetaria (% personas),pobre,Formal + informal,Q5 menos pobre,12.662,960,13
+Economía,Pobreza monetaria (% personas),pobre,Presencia menor,Q1 más pobre,53.045,2893,87
+Economía,Pobreza monetaria (% personas),pobre,Presencia menor,Q2,42.266,3467,83
+Economía,Pobreza monetaria (% personas),pobre,Presencia menor,Q3,35.402,4555,87
+Economía,Pobreza monetaria (% personas),pobre,Presencia menor,Q4,30.287,8978,99
+Economía,Pobreza monetaria (% personas),pobre,Presencia menor,Q5 menos pobre,20.39,20861,114
+Economía,Pobreza monetaria (% personas),pobre,Sin minería,Q1 más pobre,49.208,4852,128
+Economía,Pobreza monetaria (% personas),pobre,Sin minería,Q2,44.227,4629,114
+Economía,Pobreza monetaria (% personas),pobre,Sin minería,Q3,33.204,5990,127
+Economía,Pobreza monetaria (% personas),pobre,Sin minería,Q4,28.429,7797,130
+Economía,Pobreza monetaria (% personas),pobre,Sin minería,Q5 menos pobre,22.177,18056,124
+Economía,Pobreza monetaria (% personas),pobre,Solo formal,Q1 más pobre,47.411,45,2
+Economía,Pobreza monetaria (% personas),pobre,Solo formal,Q2,45.746,99,4
+Economía,Pobreza monetaria (% personas),pobre,Solo formal,Q3,47.743,120,4
+Economía,Pobreza monetaria (% personas),pobre,Solo formal,Q4,24.883,940,8
+Economía,Pobreza monetaria (% personas),pobre,Solo formal,Q5 menos pobre,24.813,1517,12
+Economía,Pobreza monetaria (% personas),pobre,Solo informal,Q1 más pobre,45.657,1278,32
+Economía,Pobreza monetaria (% personas),pobre,Solo informal,Q2,44.467,1711,45
+Economía,Pobreza monetaria (% personas),pobre,Solo informal,Q3,30.302,1485,33
+Economía,Pobreza monetaria (% personas),pobre,Solo informal,Q4,26.153,2217,23
+Economía,Pobreza monetaria (% personas),pobre,Solo informal,Q5 menos pobre,16.751,8218,51
+Economía,Pobreza extrema (% personas),pobre_extremo,Formal + informal,Q1 más pobre,31.264,191,5
+Economía,Pobreza extrema (% personas),pobre_extremo,Formal + informal,Q2,6.269,194,7
+Economía,Pobreza extrema (% personas),pobre_extremo,Formal + informal,Q3,13.352,510,11
+Economía,Pobreza extrema (% personas),pobre_extremo,Formal + informal,Q4,3.729,227,4
+Economía,Pobreza extrema (% personas),pobre_extremo,Formal + informal,Q5 menos pobre,2.462,960,13
+Economía,Pobreza extrema (% personas),pobre_extremo,Presencia menor,Q1 más pobre,23.139,2893,87
+Economía,Pobreza extrema (% personas),pobre_extremo,Presencia menor,Q2,13.695,3467,83
+Economía,Pobreza extrema (% personas),pobre_extremo,Presencia menor,Q3,6.613,4555,87
+Economía,Pobreza extrema (% personas),pobre_extremo,Presencia menor,Q4,4.147,8978,99
+Economía,Pobreza extrema (% personas),pobre_extremo,Presencia menor,Q5 menos pobre,1.95,20861,114
+Economía,Pobreza extrema (% personas),pobre_extremo,Sin minería,Q1 más pobre,20.439,4852,128
+Economía,Pobreza extrema (% personas),pobre_extremo,Sin minería,Q2,14.4,4629,114
+Economía,Pobreza extrema (% personas),pobre_extremo,Sin minería,Q3,7.706,5990,127
+Economía,Pobreza extrema (% personas),pobre_extremo,Sin minería,Q4,4.096,7797,130
+Economía,Pobreza extrema (% personas),pobre_extremo,Sin minería,Q5 menos pobre,2.385,18056,124
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo formal,Q1 más pobre,21.785,45,2
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo formal,Q2,18.991,99,4
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo formal,Q3,16.21,120,4
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo formal,Q4,5.449,940,8
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo formal,Q5 menos pobre,3.008,1517,12
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo informal,Q1 más pobre,17.876,1278,32
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo informal,Q2,13.451,1711,45
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo informal,Q3,5.11,1485,33
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo informal,Q4,2.759,2217,23
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo informal,Q5 menos pobre,1.171,8218,51
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Formal + informal,Q1 más pobre,1.057,191,5
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Formal + informal,Q2,1.472,194,7
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Formal + informal,Q3,1.648,510,11
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Formal + informal,Q4,1.445,227,4
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Formal + informal,Q5 menos pobre,1.973,960,13
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Presencia menor,Q1 más pobre,1.127,2893,87
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Presencia menor,Q2,1.298,3467,83
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Presencia menor,Q3,1.446,4555,87
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Presencia menor,Q4,1.576,8978,99
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Presencia menor,Q5 menos pobre,1.91,20861,114
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Sin minería,Q1 más pobre,1.185,4852,128
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Sin minería,Q2,1.27,4629,114
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Sin minería,Q3,1.472,5990,127
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Sin minería,Q4,1.6,7797,130
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Sin minería,Q5 menos pobre,1.98,18056,124
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo formal,Q1 más pobre,1.308,45,2
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo formal,Q2,1.244,99,4
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo formal,Q3,1.235,120,4
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo formal,Q4,1.908,940,8
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo formal,Q5 menos pobre,1.764,1517,12
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo informal,Q1 más pobre,1.282,1278,32
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo informal,Q2,1.217,1711,45
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo informal,Q3,1.49,1485,33
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo informal,Q4,1.571,2217,23
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo informal,Q5 menos pobre,1.923,8218,51
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Formal + informal,Q1 más pobre,2.377,322,5
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Formal + informal,Q2,4.198,336,7
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Formal + informal,Q3,8.162,872,11
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Formal + informal,Q4,8.744,391,4
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Formal + informal,Q5 menos pobre,20.76,1534,13
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Presencia menor,Q1 más pobre,0.392,5306,87
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Presencia menor,Q2,1.11,6286,83
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Presencia menor,Q3,0.519,8276,87
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Presencia menor,Q4,0.979,15577,99
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Presencia menor,Q5 menos pobre,0.751,35304,114
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Sin minería,Q1 más pobre,0.482,8750,128
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Sin minería,Q2,0.297,8350,114
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Sin minería,Q3,0.316,10897,127
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Sin minería,Q4,0.482,13912,130
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Sin minería,Q5 menos pobre,0.586,30626,124
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo formal,Q1 más pobre,8.544,75,2
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo formal,Q2,3.99,173,4
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo formal,Q3,0.0,187,4
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo formal,Q4,5.204,1463,8
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo formal,Q5 menos pobre,2.634,2466,12
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo informal,Q1 más pobre,2.39,2290,32
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo informal,Q2,2.91,3133,45
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo informal,Q3,1.283,2656,33
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo informal,Q4,0.66,3976,23
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo informal,Q5 menos pobre,1.572,13619,51
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Formal + informal,Q1 más pobre,3.222,532,5
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Formal + informal,Q2,13.143,608,7
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Formal + informal,Q3,7.645,1662,11
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Formal + informal,Q4,31.787,754,4
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Formal + informal,Q5 menos pobre,19.465,2952,13
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Presencia menor,Q1 más pobre,4.022,9077,87
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Presencia menor,Q2,8.506,10354,83
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Presencia menor,Q3,15.479,14761,87
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Presencia menor,Q4,20.027,29479,99
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Presencia menor,Q5 menos pobre,31.377,68427,114
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Sin minería,Q1 más pobre,4.239,16516,128
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Sin minería,Q2,8.004,15160,114
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Sin minería,Q3,12.261,19867,127
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Sin minería,Q4,21.755,25785,130
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Sin minería,Q5 menos pobre,33.051,60382,124
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo formal,Q1 más pobre,31.44,123,2
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo formal,Q2,10.064,286,4
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo formal,Q3,8.846,294,4
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo formal,Q4,29.203,3038,8
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo formal,Q5 menos pobre,28.967,4551,12
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo informal,Q1 más pobre,4.6,3892,32
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo informal,Q2,7.209,5295,45
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo informal,Q3,18.124,4675,33
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo informal,Q4,25.926,7844,23
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo informal,Q5 menos pobre,28.932,25995,51
+Educación,Años de estudio (25-64 años),anios_educacion,Formal + informal,Q1 más pobre,5.084,236,5
+Educación,Años de estudio (25-64 años),anios_educacion,Formal + informal,Q2,7.825,273,7
+Educación,Años de estudio (25-64 años),anios_educacion,Formal + informal,Q3,6.457,720,11
+Educación,Años de estudio (25-64 años),anios_educacion,Formal + informal,Q4,9.951,361,4
+Educación,Años de estudio (25-64 años),anios_educacion,Formal + informal,Q5 menos pobre,9.383,1444,13
+Educación,Años de estudio (25-64 años),anios_educacion,Presencia menor,Q1 más pobre,5.665,3938,87
+Educación,Años de estudio (25-64 años),anios_educacion,Presencia menor,Q2,6.391,4632,83
+Educación,Años de estudio (25-64 años),anios_educacion,Presencia menor,Q3,7.672,6592,87
+Educación,Años de estudio (25-64 años),anios_educacion,Presencia menor,Q4,9.587,14270,99
+Educación,Años de estudio (25-64 años),anios_educacion,Presencia menor,Q5 menos pobre,11.012,33498,114
+Educación,Años de estudio (25-64 años),anios_educacion,Sin minería,Q1 más pobre,5.89,6987,128
+Educación,Años de estudio (25-64 años),anios_educacion,Sin minería,Q2,7.119,6388,114
+Educación,Años de estudio (25-64 años),anios_educacion,Sin minería,Q3,7.862,8734,127
+Educación,Años de estudio (25-64 años),anios_educacion,Sin minería,Q4,9.806,12259,130
+Educación,Años de estudio (25-64 años),anios_educacion,Sin minería,Q5 menos pobre,11.574,29901,124
+Educación,Años de estudio (25-64 años),anios_educacion,Solo formal,Q1 más pobre,6.153,60,2
+Educación,Años de estudio (25-64 años),anios_educacion,Solo formal,Q2,5.428,136,4
+Educación,Años de estudio (25-64 años),anios_educacion,Solo formal,Q3,7.008,115,4
+Educación,Años de estudio (25-64 años),anios_educacion,Solo formal,Q4,9.885,1437,8
+Educación,Años de estudio (25-64 años),anios_educacion,Solo formal,Q5 menos pobre,10.873,2290,12
+Educación,Años de estudio (25-64 años),anios_educacion,Solo informal,Q1 más pobre,5.605,1774,32
+Educación,Años de estudio (25-64 años),anios_educacion,Solo informal,Q2,6.278,2332,45
+Educación,Años de estudio (25-64 años),anios_educacion,Solo informal,Q3,7.61,2138,33
+Educación,Años de estudio (25-64 años),anios_educacion,Solo informal,Q4,10.069,3658,23
+Educación,Años de estudio (25-64 años),anios_educacion,Solo informal,Q5 menos pobre,10.607,12800,51
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Formal + informal,Q1 más pobre,23.632,236,5
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Formal + informal,Q2,47.609,273,7
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Formal + informal,Q3,38.35,720,11
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Formal + informal,Q4,66.119,361,4
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Formal + informal,Q5 menos pobre,61.693,1444,13
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Presencia menor,Q1 más pobre,27.171,3938,87
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Presencia menor,Q2,32.825,4632,83
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Presencia menor,Q3,42.756,6592,87
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Presencia menor,Q4,60.764,14270,99
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Presencia menor,Q5 menos pobre,73.333,33498,114
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Sin minería,Q1 más pobre,26.137,6987,128
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Sin minería,Q2,36.539,6388,114
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Sin minería,Q3,45.542,8734,127
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Sin minería,Q4,63.705,12259,130
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Sin minería,Q5 menos pobre,79.335,29901,124
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo formal,Q1 más pobre,31.422,60,2
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo formal,Q2,29.732,136,4
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo formal,Q3,43.152,115,4
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo formal,Q4,64.123,1437,8
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo formal,Q5 menos pobre,74.68,2290,12
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo informal,Q1 más pobre,27.137,1774,32
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo informal,Q2,33.599,2332,45
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo informal,Q3,43.851,2138,33
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo informal,Q4,65.189,3658,23
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo informal,Q5 menos pobre,70.346,12800,51
+Educación,"Matriculados (12-16 años, %)",matriculado,Formal + informal,Q1 más pobre,92.186,58,5
+Educación,"Matriculados (12-16 años, %)",matriculado,Formal + informal,Q2,98.911,63,6
+Educación,"Matriculados (12-16 años, %)",matriculado,Formal + informal,Q3,91.387,199,11
+Educación,"Matriculados (12-16 años, %)",matriculado,Formal + informal,Q4,86.753,78,4
+Educación,"Matriculados (12-16 años, %)",matriculado,Formal + informal,Q5 menos pobre,91.103,325,12
+Educación,"Matriculados (12-16 años, %)",matriculado,Presencia menor,Q1 más pobre,82.572,1147,85
+Educación,"Matriculados (12-16 años, %)",matriculado,Presencia menor,Q2,84.898,1087,80
+Educación,"Matriculados (12-16 años, %)",matriculado,Presencia menor,Q3,87.816,1638,86
+Educación,"Matriculados (12-16 años, %)",matriculado,Presencia menor,Q4,82.938,2927,99
+Educación,"Matriculados (12-16 años, %)",matriculado,Presencia menor,Q5 menos pobre,86.907,6259,113
+Educación,"Matriculados (12-16 años, %)",matriculado,Sin minería,Q1 más pobre,83.132,2049,125
+Educación,"Matriculados (12-16 años, %)",matriculado,Sin minería,Q2,84.649,1931,112
+Educación,"Matriculados (12-16 años, %)",matriculado,Sin minería,Q3,86.607,2330,126
+Educación,"Matriculados (12-16 años, %)",matriculado,Sin minería,Q4,84.697,2569,126
+Educación,"Matriculados (12-16 años, %)",matriculado,Sin minería,Q5 menos pobre,89.602,5185,123
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo formal,Q1 más pobre,64.491,15,2
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo formal,Q2,75.465,47,4
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo formal,Q3,87.654,23,4
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo formal,Q4,91.004,277,8
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo formal,Q5 menos pobre,92.189,389,12
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo informal,Q1 más pobre,79.783,467,32
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo informal,Q2,82.231,617,44
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo informal,Q3,80.353,541,33
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo informal,Q4,86.76,810,23
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo informal,Q5 menos pobre,86.991,2355,50
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Formal + informal,Q1 más pobre,21.376,388,5
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Formal + informal,Q2,15.082,436,7
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Formal + informal,Q3,17.613,1110,11
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Formal + informal,Q4,4.652,548,4
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Formal + informal,Q5 menos pobre,4.357,2063,13
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Presencia menor,Q1 más pobre,19.548,6478,87
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Presencia menor,Q2,18.946,7645,83
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Presencia menor,Q3,11.202,10718,87
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Presencia menor,Q4,6.077,22170,99
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Presencia menor,Q5 menos pobre,3.585,52709,114
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Sin minería,Q1 más pobre,17.274,11123,128
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Sin minería,Q2,14.566,10689,114
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Sin minería,Q3,10.439,13933,127
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Sin minería,Q4,4.91,19394,130
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Sin minería,Q5 menos pobre,2.657,47210,124
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo formal,Q1 más pobre,18.081,94,2
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo formal,Q2,19.345,209,4
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo formal,Q3,21.691,225,4
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo formal,Q4,8.071,2272,8
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo formal,Q5 menos pobre,3.789,3548,12
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo informal,Q1 más pobre,18.562,2868,32
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo informal,Q2,18.108,3833,45
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo informal,Q3,12.085,3429,33
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo informal,Q4,4.194,5716,23
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo informal,Q5 menos pobre,3.811,19890,51
+Salud,Con algún seguro de salud (%),con_seguro,Formal + informal,Q1 más pobre,96.255,532,5
+Salud,Con algún seguro de salud (%),con_seguro,Formal + informal,Q2,92.917,608,7
+Salud,Con algún seguro de salud (%),con_seguro,Formal + informal,Q3,88.061,1662,11
+Salud,Con algún seguro de salud (%),con_seguro,Formal + informal,Q4,95.7,754,4
+Salud,Con algún seguro de salud (%),con_seguro,Formal + informal,Q5 menos pobre,77.498,2952,13
+Salud,Con algún seguro de salud (%),con_seguro,Presencia menor,Q1 más pobre,95.806,9077,87
+Salud,Con algún seguro de salud (%),con_seguro,Presencia menor,Q2,94.273,10354,83
+Salud,Con algún seguro de salud (%),con_seguro,Presencia menor,Q3,92.624,14761,87
+Salud,Con algún seguro de salud (%),con_seguro,Presencia menor,Q4,86.307,29479,99
+Salud,Con algún seguro de salud (%),con_seguro,Presencia menor,Q5 menos pobre,86.988,68427,114
+Salud,Con algún seguro de salud (%),con_seguro,Sin minería,Q1 más pobre,94.478,16516,128
+Salud,Con algún seguro de salud (%),con_seguro,Sin minería,Q2,91.698,15160,114
+Salud,Con algún seguro de salud (%),con_seguro,Sin minería,Q3,92.321,19867,127
+Salud,Con algún seguro de salud (%),con_seguro,Sin minería,Q4,88.727,25785,130
+Salud,Con algún seguro de salud (%),con_seguro,Sin minería,Q5 menos pobre,85.926,60382,124
+Salud,Con algún seguro de salud (%),con_seguro,Solo formal,Q1 más pobre,94.848,123,2
+Salud,Con algún seguro de salud (%),con_seguro,Solo formal,Q2,95.693,286,4
+Salud,Con algún seguro de salud (%),con_seguro,Solo formal,Q3,95.345,294,4
+Salud,Con algún seguro de salud (%),con_seguro,Solo formal,Q4,84.039,3038,8
+Salud,Con algún seguro de salud (%),con_seguro,Solo formal,Q5 menos pobre,88.666,4551,12
+Salud,Con algún seguro de salud (%),con_seguro,Solo informal,Q1 más pobre,92.269,3892,32
+Salud,Con algún seguro de salud (%),con_seguro,Solo informal,Q2,92.733,5295,45
+Salud,Con algún seguro de salud (%),con_seguro,Solo informal,Q3,90.939,4675,33
+Salud,Con algún seguro de salud (%),con_seguro,Solo informal,Q4,89.024,7844,23
+Salud,Con algún seguro de salud (%),con_seguro,Solo informal,Q5 menos pobre,87.395,25995,51
+Salud,Afiliados al SIS (%),sis,Formal + informal,Q1 más pobre,93.033,532,5
+Salud,Afiliados al SIS (%),sis,Formal + informal,Q2,77.832,608,7
+Salud,Afiliados al SIS (%),sis,Formal + informal,Q3,79.696,1662,11
+Salud,Afiliados al SIS (%),sis,Formal + informal,Q4,63.02,754,4
+Salud,Afiliados al SIS (%),sis,Formal + informal,Q5 menos pobre,57.378,2952,13
+Salud,Afiliados al SIS (%),sis,Presencia menor,Q1 más pobre,91.599,9077,87
+Salud,Afiliados al SIS (%),sis,Presencia menor,Q2,85.476,10354,83
+Salud,Afiliados al SIS (%),sis,Presencia menor,Q3,76.615,14761,87
+Salud,Afiliados al SIS (%),sis,Presencia menor,Q4,65.052,29479,99
+Salud,Afiliados al SIS (%),sis,Presencia menor,Q5 menos pobre,53.16,68427,114
+Salud,Afiliados al SIS (%),sis,Sin minería,Q1 más pobre,89.873,16516,128
+Salud,Afiliados al SIS (%),sis,Sin minería,Q2,83.369,15160,114
+Salud,Afiliados al SIS (%),sis,Sin minería,Q3,79.412,19867,127
+Salud,Afiliados al SIS (%),sis,Sin minería,Q4,64.835,25785,130
+Salud,Afiliados al SIS (%),sis,Sin minería,Q5 menos pobre,48.068,60382,124
+Salud,Afiliados al SIS (%),sis,Solo formal,Q1 más pobre,62.042,123,2
+Salud,Afiliados al SIS (%),sis,Solo formal,Q2,85.487,286,4
+Salud,Afiliados al SIS (%),sis,Solo formal,Q3,86.379,294,4
+Salud,Afiliados al SIS (%),sis,Solo formal,Q4,52.97,3038,8
+Salud,Afiliados al SIS (%),sis,Solo formal,Q5 menos pobre,56.644,4551,12
+Salud,Afiliados al SIS (%),sis,Solo informal,Q1 más pobre,87.285,3892,32
+Salud,Afiliados al SIS (%),sis,Solo informal,Q2,85.336,5295,45
+Salud,Afiliados al SIS (%),sis,Solo informal,Q3,72.345,4675,33
+Salud,Afiliados al SIS (%),sis,Solo informal,Q4,60.972,7844,23
+Salud,Afiliados al SIS (%),sis,Solo informal,Q5 menos pobre,57.283,25995,51
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Formal + informal,Q1 más pobre,31.429,532,5
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Formal + informal,Q2,43.233,608,7
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Formal + informal,Q3,34.915,1662,11
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Formal + informal,Q4,45.619,754,4
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Formal + informal,Q5 menos pobre,39.052,2952,13
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Presencia menor,Q1 más pobre,33.943,9077,87
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Presencia menor,Q2,37.913,10354,83
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Presencia menor,Q3,37.019,14761,87
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Presencia menor,Q4,42.569,29479,99
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Presencia menor,Q5 menos pobre,45.355,68427,114
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Sin minería,Q1 más pobre,35.042,16516,128
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Sin minería,Q2,39.81,15160,114
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Sin minería,Q3,40.265,19867,127
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Sin minería,Q4,43.615,25785,130
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Sin minería,Q5 menos pobre,45.915,60383,124
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo formal,Q1 más pobre,34.6,123,2
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo formal,Q2,36.735,286,4
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo formal,Q3,39.319,294,4
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo formal,Q4,40.04,3038,8
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo formal,Q5 menos pobre,48.986,4551,12
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo informal,Q1 más pobre,38.749,3892,32
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo informal,Q2,38.668,5295,45
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo informal,Q3,38.537,4675,33
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo informal,Q4,41.217,7844,23
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo informal,Q5 menos pobre,43.561,25995,51
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Formal + informal,Q1 más pobre,33.352,381,5
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Formal + informal,Q2,29.354,330,7
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Formal + informal,Q3,23.183,933,11
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Formal + informal,Q4,35.315,497,4
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Formal + informal,Q5 menos pobre,27.574,1506,13
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Presencia menor,Q1 más pobre,25.885,5537,87
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Presencia menor,Q2,27.308,6684,83
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Presencia menor,Q3,29.115,8541,87
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Presencia menor,Q4,25.7,17201,99
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Presencia menor,Q5 menos pobre,29.363,37519,114
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Sin minería,Q1 más pobre,28.212,9352,128
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Sin minería,Q2,26.052,8619,114
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Sin minería,Q3,28.342,11259,127
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Sin minería,Q4,28.154,14416,130
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Sin minería,Q5 menos pobre,33.503,28672,124
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo formal,Q1 más pobre,33.621,78,2
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo formal,Q2,27.048,201,4
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo formal,Q3,34.739,212,4
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo formal,Q4,23.92,1781,8
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo formal,Q5 menos pobre,33.065,2672,12
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo informal,Q1 más pobre,23.988,2351,32
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo informal,Q2,26.183,3292,45
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo informal,Q3,30.433,2579,33
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo informal,Q4,26.865,4139,23
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo informal,Q5 menos pobre,26.984,15484,51
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Formal + informal,Q1 más pobre,77.811,191,5
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Formal + informal,Q2,83.206,194,7
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Formal + informal,Q3,92.097,510,11
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Formal + informal,Q4,72.006,227,4
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Formal + informal,Q5 menos pobre,58.322,960,13
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Presencia menor,Q1 más pobre,85.293,2893,87
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Presencia menor,Q2,82.697,3467,83
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Presencia menor,Q3,87.793,4555,87
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Presencia menor,Q4,82.306,8978,99
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Presencia menor,Q5 menos pobre,88.796,20861,114
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Sin minería,Q1 más pobre,75.337,4852,128
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Sin minería,Q2,75.081,4629,114
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Sin minería,Q3,84.193,5990,127
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Sin minería,Q4,86.153,7797,130
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Sin minería,Q5 menos pobre,92.338,18056,124
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo formal,Q1 más pobre,94.733,45,2
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo formal,Q2,53.558,99,4
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo formal,Q3,87.548,120,4
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo formal,Q4,94.21,940,8
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo formal,Q5 menos pobre,86.036,1517,12
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo informal,Q1 más pobre,85.145,1278,32
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo informal,Q2,85.366,1711,45
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo informal,Q3,83.475,1485,33
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo informal,Q4,81.637,2217,23
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo informal,Q5 menos pobre,82.637,8218,51
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Formal + informal,Q1 más pobre,13.296,191,5
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Formal + informal,Q2,48.599,194,7
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Formal + informal,Q3,64.731,510,11
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Formal + informal,Q4,68.901,227,4
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Formal + informal,Q5 menos pobre,53.417,960,13
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Presencia menor,Q1 más pobre,32.887,2893,87
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Presencia menor,Q2,42.57,3467,83
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Presencia menor,Q3,59.776,4555,87
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Presencia menor,Q4,70.471,8978,99
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Presencia menor,Q5 menos pobre,83.084,20861,114
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Sin minería,Q1 más pobre,29.66,4852,128
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Sin minería,Q2,37.036,4629,114
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Sin minería,Q3,52.872,5990,127
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Sin minería,Q4,72.915,7797,130
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Sin minería,Q5 menos pobre,89.881,18056,124
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo formal,Q1 más pobre,59.281,45,2
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo formal,Q2,42.9,99,4
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo formal,Q3,35.081,120,4
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo formal,Q4,83.041,940,8
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo formal,Q5 menos pobre,78.662,1517,12
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo informal,Q1 más pobre,33.611,1278,32
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo informal,Q2,55.431,1711,45
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo informal,Q3,51.388,1485,33
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo informal,Q4,71.587,2217,23
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo informal,Q5 menos pobre,74.708,8218,51
+Vivienda,Electricidad (% hogares),electricidad,Formal + informal,Q1 más pobre,84.947,191,5
+Vivienda,Electricidad (% hogares),electricidad,Formal + informal,Q2,85.258,194,7
+Vivienda,Electricidad (% hogares),electricidad,Formal + informal,Q3,96.756,510,11
+Vivienda,Electricidad (% hogares),electricidad,Formal + informal,Q4,91.618,227,4
+Vivienda,Electricidad (% hogares),electricidad,Formal + informal,Q5 menos pobre,95.85,960,13
+Vivienda,Electricidad (% hogares),electricidad,Presencia menor,Q1 más pobre,90.42,2893,87
+Vivienda,Electricidad (% hogares),electricidad,Presencia menor,Q2,90.828,3467,83
+Vivienda,Electricidad (% hogares),electricidad,Presencia menor,Q3,93.826,4555,87
+Vivienda,Electricidad (% hogares),electricidad,Presencia menor,Q4,97.338,8978,99
+Vivienda,Electricidad (% hogares),electricidad,Presencia menor,Q5 menos pobre,97.767,20861,114
+Vivienda,Electricidad (% hogares),electricidad,Sin minería,Q1 más pobre,82.332,4852,128
+Vivienda,Electricidad (% hogares),electricidad,Sin minería,Q2,88.955,4629,114
+Vivienda,Electricidad (% hogares),electricidad,Sin minería,Q3,91.799,5990,127
+Vivienda,Electricidad (% hogares),electricidad,Sin minería,Q4,96.882,7797,130
+Vivienda,Electricidad (% hogares),electricidad,Sin minería,Q5 menos pobre,99.173,18056,124
+Vivienda,Electricidad (% hogares),electricidad,Solo formal,Q1 más pobre,97.316,45,2
+Vivienda,Electricidad (% hogares),electricidad,Solo formal,Q2,54.729,99,4
+Vivienda,Electricidad (% hogares),electricidad,Solo formal,Q3,83.885,120,4
+Vivienda,Electricidad (% hogares),electricidad,Solo formal,Q4,97.832,940,8
+Vivienda,Electricidad (% hogares),electricidad,Solo formal,Q5 menos pobre,99.352,1517,12
+Vivienda,Electricidad (% hogares),electricidad,Solo informal,Q1 más pobre,93.28,1278,32
+Vivienda,Electricidad (% hogares),electricidad,Solo informal,Q2,89.201,1711,45
+Vivienda,Electricidad (% hogares),electricidad,Solo informal,Q3,95.79,1485,33
+Vivienda,Electricidad (% hogares),electricidad,Solo informal,Q4,96.771,2217,23
+Vivienda,Electricidad (% hogares),electricidad,Solo informal,Q5 menos pobre,97.029,8218,51
+Vivienda,Internet en casa (% hogares),internet,Formal + informal,Q1 más pobre,65.895,191,5
+Vivienda,Internet en casa (% hogares),internet,Formal + informal,Q2,64.044,194,7
+Vivienda,Internet en casa (% hogares),internet,Formal + informal,Q3,72.982,510,11
+Vivienda,Internet en casa (% hogares),internet,Formal + informal,Q4,80.917,227,4
+Vivienda,Internet en casa (% hogares),internet,Formal + informal,Q5 menos pobre,80.89,960,13
+Vivienda,Internet en casa (% hogares),internet,Presencia menor,Q1 más pobre,61.145,2893,87
+Vivienda,Internet en casa (% hogares),internet,Presencia menor,Q2,64.732,3467,83
+Vivienda,Internet en casa (% hogares),internet,Presencia menor,Q3,70.782,4555,87
+Vivienda,Internet en casa (% hogares),internet,Presencia menor,Q4,79.925,8978,99
+Vivienda,Internet en casa (% hogares),internet,Presencia menor,Q5 menos pobre,85.942,20861,114
+Vivienda,Internet en casa (% hogares),internet,Sin minería,Q1 más pobre,56.905,4852,128
+Vivienda,Internet en casa (% hogares),internet,Sin minería,Q2,58.306,4629,114
+Vivienda,Internet en casa (% hogares),internet,Sin minería,Q3,68.704,5990,127
+Vivienda,Internet en casa (% hogares),internet,Sin minería,Q4,79.775,7797,130
+Vivienda,Internet en casa (% hogares),internet,Sin minería,Q5 menos pobre,87.297,18056,124
+Vivienda,Internet en casa (% hogares),internet,Solo formal,Q1 más pobre,78.284,45,2
+Vivienda,Internet en casa (% hogares),internet,Solo formal,Q2,67.478,99,4
+Vivienda,Internet en casa (% hogares),internet,Solo formal,Q3,55.686,120,4
+Vivienda,Internet en casa (% hogares),internet,Solo formal,Q4,82.578,940,8
+Vivienda,Internet en casa (% hogares),internet,Solo formal,Q5 menos pobre,84.984,1517,12
+Vivienda,Internet en casa (% hogares),internet,Solo informal,Q1 más pobre,58.462,1278,32
+Vivienda,Internet en casa (% hogares),internet,Solo informal,Q2,63.027,1711,45
+Vivienda,Internet en casa (% hogares),internet,Solo informal,Q3,70.509,1485,33
+Vivienda,Internet en casa (% hogares),internet,Solo informal,Q4,81.891,2217,23
+Vivienda,Internet en casa (% hogares),internet,Solo informal,Q5 menos pobre,84.925,8218,51
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Formal + informal,Q1 más pobre,74.709,191,5
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Formal + informal,Q2,49.414,193,7
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Formal + informal,Q3,45.19,506,11
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Formal + informal,Q4,23.305,227,4
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Formal + informal,Q5 menos pobre,14.566,959,13
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Presencia menor,Q1 más pobre,72.693,2892,87
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Presencia menor,Q2,55.539,3464,83
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Presencia menor,Q3,45.1,4521,87
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Presencia menor,Q4,20.264,8865,99
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Presencia menor,Q5 menos pobre,10.721,20595,114
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Sin minería,Q1 más pobre,63.386,4851,128
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Sin minería,Q2,52.368,4617,114
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Sin minería,Q3,39.272,5970,127
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Sin minería,Q4,19.697,7692,130
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Sin minería,Q5 menos pobre,5.759,17717,124
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo formal,Q1 más pobre,65.956,45,2
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo formal,Q2,77.159,99,4
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo formal,Q3,75.063,120,4
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo formal,Q4,18.961,935,8
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo formal,Q5 menos pobre,7.761,1494,12
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo informal,Q1 más pobre,66.78,1276,32
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo informal,Q2,57.293,1711,45
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo informal,Q3,51.261,1475,33
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo informal,Q4,17.814,2184,23
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo informal,Q5 menos pobre,9.243,8108,51
+Vivienda,Hacinamiento (% hogares),hacinamiento,Formal + informal,Q1 más pobre,7.172,191,5
+Vivienda,Hacinamiento (% hogares),hacinamiento,Formal + informal,Q2,1.461,194,7
+Vivienda,Hacinamiento (% hogares),hacinamiento,Formal + informal,Q3,6.219,510,11
+Vivienda,Hacinamiento (% hogares),hacinamiento,Formal + informal,Q4,3.464,227,4
+Vivienda,Hacinamiento (% hogares),hacinamiento,Formal + informal,Q5 menos pobre,7.446,960,13
+Vivienda,Hacinamiento (% hogares),hacinamiento,Presencia menor,Q1 más pobre,4.415,2893,87
+Vivienda,Hacinamiento (% hogares),hacinamiento,Presencia menor,Q2,4.79,3467,83
+Vivienda,Hacinamiento (% hogares),hacinamiento,Presencia menor,Q3,4.873,4555,87
+Vivienda,Hacinamiento (% hogares),hacinamiento,Presencia menor,Q4,3.997,8978,99
+Vivienda,Hacinamiento (% hogares),hacinamiento,Presencia menor,Q5 menos pobre,3.465,20861,114
+Vivienda,Hacinamiento (% hogares),hacinamiento,Sin minería,Q1 más pobre,7.187,4852,128
+Vivienda,Hacinamiento (% hogares),hacinamiento,Sin minería,Q2,4.912,4629,114
+Vivienda,Hacinamiento (% hogares),hacinamiento,Sin minería,Q3,5.918,5990,127
+Vivienda,Hacinamiento (% hogares),hacinamiento,Sin minería,Q4,4.326,7797,130
+Vivienda,Hacinamiento (% hogares),hacinamiento,Sin minería,Q5 menos pobre,3.161,18056,124
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo formal,Q1 más pobre,2.684,45,2
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo formal,Q2,3.133,99,4
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo formal,Q3,0.923,120,4
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo formal,Q4,5.94,940,8
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo formal,Q5 menos pobre,4.367,1517,12
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo informal,Q1 más pobre,4.294,1278,32
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo informal,Q2,5.411,1711,45
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo informal,Q3,4.225,1485,33
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo informal,Q4,3.116,2217,23
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo informal,Q5 menos pobre,2.866,8218,51

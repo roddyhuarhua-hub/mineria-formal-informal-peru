@@ -1,0 +1,91 @@
+prueba,indicador,grupo,diferencia_pp,p_valor,distritos
+REINFO ≥ 5,pobre,Solo formal,0.8713,0.6925,23
+REINFO ≥ 5,pobre,Solo informal,1.4439,0.2412,374
+REINFO ≥ 5,pobre,Formal + informal,2.3136,0.1828,65
+REINFO ≥ 5,desague_red_publica,Solo formal,9.3562,0.0021,23
+REINFO ≥ 5,desague_red_publica,Solo informal,-5.0872,0.0057,374
+REINFO ≥ 5,desague_red_publica,Formal + informal,-7.561,0.106,65
+REINFO ≥ 5,agua_red_publica,Solo formal,-0.2006,0.9554,23
+REINFO ≥ 5,agua_red_publica,Solo informal,-4.934,0.0139,374
+REINFO ≥ 5,agua_red_publica,Formal + informal,-6.0782,0.1768,65
+REINFO ≥ 5,secundaria_completa,Solo formal,-3.642,0.3436,23
+REINFO ≥ 5,secundaria_completa,Solo informal,-2.688,0.025,374
+REINFO ≥ 5,secundaria_completa,Formal + informal,-3.5878,0.086,65
+REINFO ≥ 5,con_seguro,Solo formal,-1.59,0.4722,23
+REINFO ≥ 5,con_seguro,Solo informal,-0.2797,0.7562,374
+REINFO ≥ 5,con_seguro,Formal + informal,-1.1061,0.5643,65
+REINFO ≥ 5,atendido_en_establecimiento,Solo formal,-1.1133,0.7913,23
+REINFO ≥ 5,atendido_en_establecimiento,Solo informal,-1.584,0.0258,374
+REINFO ≥ 5,atendido_en_establecimiento,Formal + informal,-0.2465,0.8419,65
+REINFO ≥ 10 (principal),pobre,Solo formal,2.7108,0.1261,41
+REINFO ≥ 10 (principal),pobre,Solo informal,-0.1976,0.8766,235
+REINFO ≥ 10 (principal),pobre,Formal + informal,1.2608,0.6365,47
+REINFO ≥ 10 (principal),desague_red_publica,Solo formal,-3.6121,0.5115,41
+REINFO ≥ 10 (principal),desague_red_publica,Solo informal,-4.192,0.079,235
+REINFO ≥ 10 (principal),desague_red_publica,Formal + informal,-10.3488,0.2504,47
+REINFO ≥ 10 (principal),agua_red_publica,Solo formal,-1.6131,0.6913,41
+REINFO ≥ 10 (principal),agua_red_publica,Solo informal,-4.0349,0.0761,235
+REINFO ≥ 10 (principal),agua_red_publica,Formal + informal,-12.8462,0.184,47
+REINFO ≥ 10 (principal),secundaria_completa,Solo formal,-2.8211,0.2602,41
+REINFO ≥ 10 (principal),secundaria_completa,Solo informal,-1.9051,0.2063,235
+REINFO ≥ 10 (principal),secundaria_completa,Formal + informal,-5.1983,0.0982,47
+REINFO ≥ 10 (principal),con_seguro,Solo formal,0.5671,0.726,41
+REINFO ≥ 10 (principal),con_seguro,Solo informal,-0.1456,0.8575,235
+REINFO ≥ 10 (principal),con_seguro,Formal + informal,-4.5296,0.109,47
+REINFO ≥ 10 (principal),atendido_en_establecimiento,Solo formal,-0.004,0.9979,41
+REINFO ≥ 10 (principal),atendido_en_establecimiento,Solo informal,-2.4918,0.0023,235
+REINFO ≥ 10 (principal),atendido_en_establecimiento,Formal + informal,-0.8772,0.6577,47
+REINFO ≥ 25,pobre,Solo formal,3.3184,0.0411,55
+REINFO ≥ 25,pobre,Solo informal,-0.9599,0.5572,110
+REINFO ≥ 25,pobre,Formal + informal,-2.9158,0.1671,33
+REINFO ≥ 25,desague_red_publica,Solo formal,-3.4073,0.4558,55
+REINFO ≥ 25,desague_red_publica,Solo informal,-5.4279,0.0924,110
+REINFO ≥ 25,desague_red_publica,Formal + informal,-17.4316,0.2573,33
+REINFO ≥ 25,agua_red_publica,Solo formal,-2.5142,0.4519,55
+REINFO ≥ 25,agua_red_publica,Solo informal,-3.7699,0.2483,110
+REINFO ≥ 25,agua_red_publica,Formal + informal,-19.2541,0.2436,33
+REINFO ≥ 25,secundaria_completa,Solo formal,-2.7694,0.2216,55
+REINFO ≥ 25,secundaria_completa,Solo informal,1.3826,0.454,110
+REINFO ≥ 25,secundaria_completa,Formal + informal,-8.0775,0.0428,33
+REINFO ≥ 25,con_seguro,Solo formal,0.4491,0.7459,55
+REINFO ≥ 25,con_seguro,Solo informal,0.2651,0.8148,110
+REINFO ≥ 25,con_seguro,Formal + informal,-8.9912,0.0474,33
+REINFO ≥ 25,atendido_en_establecimiento,Solo formal,-0.1411,0.9181,55
+REINFO ≥ 25,atendido_en_establecimiento,Solo informal,-0.9579,0.343,110
+REINFO ≥ 25,atendido_en_establecimiento,Formal + informal,-1.209,0.5905,33
+Solo REINFO vigentes ≥ 10,pobre,Solo formal,2.8433,0.0746,63
+Solo REINFO vigentes ≥ 10,pobre,Solo informal,-2.5033,0.0636,115
+Solo REINFO vigentes ≥ 10,pobre,Formal + informal,-1.2541,0.7459,25
+Solo REINFO vigentes ≥ 10,desague_red_publica,Solo formal,-2.9383,0.5177,63
+Solo REINFO vigentes ≥ 10,desague_red_publica,Solo informal,-5.701,0.0837,115
+Solo REINFO vigentes ≥ 10,desague_red_publica,Formal + informal,-23.5328,0.1735,25
+Solo REINFO vigentes ≥ 10,agua_red_publica,Solo formal,-2.0495,0.5354,63
+Solo REINFO vigentes ≥ 10,agua_red_publica,Solo informal,-5.4682,0.0834,115
+Solo REINFO vigentes ≥ 10,agua_red_publica,Formal + informal,-25.7753,0.1639,25
+Solo REINFO vigentes ≥ 10,secundaria_completa,Solo formal,-2.9428,0.1738,63
+Solo REINFO vigentes ≥ 10,secundaria_completa,Solo informal,0.4442,0.8057,115
+Solo REINFO vigentes ≥ 10,secundaria_completa,Formal + informal,-7.9256,0.0906,25
+Solo REINFO vigentes ≥ 10,con_seguro,Solo formal,0.2729,0.843,63
+Solo REINFO vigentes ≥ 10,con_seguro,Solo informal,0.4361,0.6664,115
+Solo REINFO vigentes ≥ 10,con_seguro,Formal + informal,-9.953,0.0666,25
+Solo REINFO vigentes ≥ 10,atendido_en_establecimiento,Solo formal,-0.3159,0.8051,63
+Solo REINFO vigentes ≥ 10,atendido_en_establecimiento,Solo informal,-1.6551,0.0713,115
+Solo REINFO vigentes ≥ 10,atendido_en_establecimiento,Formal + informal,-0.3239,0.9121,25
+"Principal, sin Lima Metropolitana",pobre,Solo formal,-0.1759,0.8985,41
+"Principal, sin Lima Metropolitana",pobre,Solo informal,-0.7953,0.5304,235
+"Principal, sin Lima Metropolitana",pobre,Formal + informal,0.4948,0.8507,47
+"Principal, sin Lima Metropolitana",desague_red_publica,Solo formal,5.2678,0.0177,41
+"Principal, sin Lima Metropolitana",desague_red_publica,Solo informal,-1.6677,0.51,235
+"Principal, sin Lima Metropolitana",desague_red_publica,Formal + informal,-8.9721,0.3075,47
+"Principal, sin Lima Metropolitana",agua_red_publica,Solo formal,4.1869,0.0473,41
+"Principal, sin Lima Metropolitana",agua_red_publica,Solo informal,-1.7993,0.4181,235
+"Principal, sin Lima Metropolitana",agua_red_publica,Formal + informal,-11.5733,0.2184,47
+"Principal, sin Lima Metropolitana",secundaria_completa,Solo formal,0.9696,0.7021,41
+"Principal, sin Lima Metropolitana",secundaria_completa,Solo informal,-2.3335,0.0991,235
+"Principal, sin Lima Metropolitana",secundaria_completa,Formal + informal,-5.1958,0.1,47
+"Principal, sin Lima Metropolitana",con_seguro,Solo formal,-2.0286,0.1327,41
+"Principal, sin Lima Metropolitana",con_seguro,Solo informal,-1.2625,0.113,235
+"Principal, sin Lima Metropolitana",con_seguro,Formal + informal,-5.1697,0.0703,47
+"Principal, sin Lima Metropolitana",atendido_en_establecimiento,Solo formal,2.2542,0.2313,41
+"Principal, sin Lima Metropolitana",atendido_en_establecimiento,Solo informal,-2.1827,0.0097,235
+"Principal, sin Lima Metropolitana",atendido_en_establecimiento,Formal + informal,-0.4893,0.8041,47

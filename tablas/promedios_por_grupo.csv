@@ -1,0 +1,96 @@
+tema,indicador,variable,grupo,valor,ic_inf,ic_sup,observaciones,distritos
+Economía,Pobreza monetaria (% personas),pobre,Sin minería,28.337,26.27,30.405,41324,623
+Economía,Pobreza monetaria (% personas),pobre,Solo formal,25.8,20.804,30.795,2721,30
+Economía,Pobreza monetaria (% personas),pobre,Solo informal,26.952,23.459,30.444,14909,184
+Economía,Pobreza monetaria (% personas),pobre,Formal + informal,28.47,20.621,36.318,2082,40
+Economía,Pobreza monetaria (% personas),pobre,Presencia menor,28.195,26.023,30.367,40754,470
+Economía,Pobreza extrema (% personas),pobre_extremo,Sin minería,5.577,4.78,6.374,41324,623
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo formal,4.436,3.03,5.842,2721,30
+Economía,Pobreza extrema (% personas),pobre_extremo,Solo informal,5.143,3.5,6.786,14909,184
+Economía,Pobreza extrema (% personas),pobre_extremo,Formal + informal,9.034,4.739,13.329,2082,40
+Economía,Pobreza extrema (% personas),pobre_extremo,Presencia menor,5.226,4.335,6.118,40754,470
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Sin minería,1.736,1.647,1.825,41324,623
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo formal,1.785,1.502,2.068,2721,30
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Solo informal,1.633,1.532,1.733,14909,184
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Formal + informal,1.691,1.579,1.804,2082,40
+Economía,Gasto por persona / línea de pobreza (veces),gasto_vs_linea,Presencia menor,1.681,1.614,1.748,40754,470
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Sin minería,0.504,0.405,0.603,72535,623
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo formal,3.43,1.145,5.716,4364,30
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Solo informal,1.576,1.1,2.051,25674,184
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Formal + informal,12.022,5.578,18.467,3455,40
+Economía,Ocupados que trabajan en minería (%),trabaja_en_mineria,Presencia menor,0.78,0.595,0.965,70749,470
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Sin minería,24.575,22.568,26.582,137710,623
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo formal,28.463,26.086,30.839,8292,30
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Solo informal,22.0,18.985,25.015,47701,184
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Formal + informal,14.284,7.89,20.678,6508,40
+Economía,"Afiliados a EsSalud, señal de empleo formal (%)",essalud,Presencia menor,23.421,21.004,25.839,132098,470
+Educación,Años de estudio (25-64 años),anios_educacion,Sin minería,10.177,9.834,10.52,64269,623
+Educación,Años de estudio (25-64 años),anios_educacion,Solo formal,10.388,9.794,10.981,4038,30
+Educación,Años de estudio (25-64 años),anios_educacion,Solo informal,9.2,8.528,9.872,22702,184
+Educación,Años de estudio (25-64 años),anios_educacion,Formal + informal,7.995,7.157,8.834,3034,40
+Educación,Años de estudio (25-64 años),anios_educacion,Presencia menor,9.678,9.254,10.102,62930,470
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Sin minería,66.46,62.975,69.945,64269,623
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo formal,69.911,63.761,76.06,4038,30
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Solo informal,58.069,51.883,64.254,22702,184
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Formal + informal,50.094,42.619,57.569,3034,40
+Educación,"Secundaria completa (25-64 años, %)",secundaria_completa,Presencia menor,61.516,57.522,65.51,62930,470
+Educación,"Matriculados (12-16 años, %)",matriculado,Sin minería,87.072,85.804,88.34,14064,612
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo formal,90.575,87.659,93.491,751,30
+Educación,"Matriculados (12-16 años, %)",matriculado,Solo informal,84.67,81.736,87.605,4790,182
+Educación,"Matriculados (12-16 años, %)",matriculado,Formal + informal,91.84,88.589,95.091,723,38
+Educación,"Matriculados (12-16 años, %)",matriculado,Presencia menor,85.575,83.889,87.26,13058,463
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Sin minería,5.72,4.804,6.637,102349,623
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo formal,5.728,3.276,8.18,6348,30
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Solo informal,7.887,6.011,9.762,35736,184
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Formal + informal,11.367,8.143,14.591,4545,40
+Educación,"Analfabetismo (15+ años, %)",analfabeto,Presencia menor,7.085,5.948,8.223,99720,470
+Salud,Con algún seguro de salud (%),con_seguro,Sin minería,88.22,87.224,89.216,137710,623
+Salud,Con algún seguro de salud (%),con_seguro,Solo formal,87.581,85.608,89.555,8292,30
+Salud,Con algún seguro de salud (%),con_seguro,Solo informal,89.33,88.204,90.456,47701,184
+Salud,Con algún seguro de salud (%),con_seguro,Formal + informal,85.762,79.476,92.049,6508,40
+Salud,Con algún seguro de salud (%),con_seguro,Presencia menor,88.582,87.251,89.913,132098,470
+Salud,Afiliados al SIS (%),sis,Sin minería,60.478,57.44,63.516,137710,623
+Salud,Afiliados al SIS (%),sis,Solo formal,56.53,53.525,59.535,8292,30
+Salud,Afiliados al SIS (%),sis,Solo informal,66.169,62.553,69.784,47701,184
+Salud,Afiliados al SIS (%),sis,Formal + informal,70.683,64.229,77.137,6508,40
+Salud,Afiliados al SIS (%),sis,Presencia menor,63.527,60.133,66.921,132098,470
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Sin minería,43.597,42.609,44.585,137711,623
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo formal,45.794,42.231,49.356,8292,30
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Solo informal,41.337,38.935,43.739,47701,184
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Formal + informal,38.019,34.357,41.681,6508,40
+Salud,Con enfermedad crónica (%),enfermedad_cronica,Presencia menor,42.444,40.965,43.924,132098,470
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Sin minería,30.609,29.477,31.74,72318,623
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo formal,30.189,26.563,33.816,4944,30
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Solo informal,26.9,25.508,28.292,27845,184
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Formal + informal,27.568,23.644,31.491,3647,40
+Salud,Se atendió en un establecimiento cuando enfermó (%),atendido_en_establecimiento,Presencia menor,28.014,26.906,29.121,75482,470
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Sin minería,87.519,85.058,89.981,41324,623
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo formal,87.955,82.115,93.796,2721,30
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Solo informal,83.09,79.433,86.747,14909,184
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Formal + informal,74.525,56.264,92.786,2082,40
+Vivienda,Agua por red pública (% hogares),agua_red_publica,Presencia menor,86.445,83.624,89.266,40754,470
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Sin minería,73.687,69.342,78.032,41324,623
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo formal,78.163,75.331,80.995,2721,30
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Solo informal,64.683,58.23,71.135,14909,184
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Formal + informal,53.5,38.111,68.89,2082,40
+Vivienda,Desagüe por red pública (% hogares),desague_red_publica,Presencia menor,70.761,65.64,75.882,40754,470
+Vivienda,Electricidad (% hogares),electricidad,Sin minería,95.816,94.809,96.823,41324,623
+Vivienda,Electricidad (% hogares),electricidad,Solo formal,97.711,95.488,99.935,2721,30
+Vivienda,Electricidad (% hogares),electricidad,Solo informal,95.422,93.658,97.187,14909,184
+Vivienda,Electricidad (% hogares),electricidad,Formal + informal,93.545,89.649,97.441,2082,40
+Vivienda,Electricidad (% hogares),electricidad,Presencia menor,96.148,95.232,97.065,40754,470
+Vivienda,Internet en casa (% hogares),internet,Sin minería,79.147,76.966,81.327,41324,623
+Vivienda,Internet en casa (% hogares),internet,Solo formal,83.292,79.332,87.252,2721,30
+Vivienda,Internet en casa (% hogares),internet,Solo informal,77.034,73.699,80.37,14909,184
+Vivienda,Internet en casa (% hogares),internet,Formal + informal,74.982,71.318,78.646,2082,40
+Vivienda,Internet en casa (% hogares),internet,Presencia menor,79.37,77.278,81.463,40754,470
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Sin minería,20.415,16.544,24.286,40847,623
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo formal,14.595,6.224,22.966,2693,30
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Solo informal,28.278,21.51,35.045,14754,184
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Formal + informal,34.491,25.711,43.27,2076,40
+Vivienda,Piso de tierra (% hogares),piso_de_tierra,Presencia menor,24.887,20.397,29.377,40337,470
+Vivienda,Hacinamiento (% hogares),hacinamiento,Sin minería,4.128,3.69,4.566,41324,623
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo formal,4.718,3.693,5.743,2721,30
+Vivienda,Hacinamiento (% hogares),hacinamiento,Solo informal,3.556,2.818,4.294,14909,184
+Vivienda,Hacinamiento (% hogares),hacinamiento,Formal + informal,6.066,4.473,7.658,2082,40
+Vivienda,Hacinamiento (% hogares),hacinamiento,Presencia menor,3.927,3.495,4.359,40754,470

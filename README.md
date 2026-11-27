@@ -1,0 +1,140 @@
+# Minería formal e informal en el Perú: ¿qué dicen los datos?
+
+**Roddy Huarhua** · historiador, relaciones comunitarias · noviembre 2026
+
+![Mapa](figuras/01_mapa_grupos.png)
+
+## La pregunta
+
+¿Los distritos con minería formal tienen mejores indicadores de **educación, salud y vivienda**?
+¿Los distritos con minería informal están peor? En vez de partir de la respuesta, armé los grupos
+con datos públicos y dejé que los números hablen.
+
+## Lo que encontré
+
+1. **Las brechas simples engañan.** Sin ajustar, los distritos con minería informal tienen 9 puntos menos de
+   desagüe y 8 puntos menos de secundaria completa que los distritos sin minería. Pero casi todo se explica porque
+   son más rurales y andinos: frente a zonas parecidas, la brecha baja a 2-4 puntos y casi nunca es estadísticamente clara.
+2. **No aparece el "beneficio" de la minería formal en los hogares.** Los 41 distritos con solo gran o mediana
+   minería tenían menos pobreza en 2018 (mediana 22 % contra 35 %), pero en la ENAHO 2022-2024, frente a zonas
+   parecidas, no muestran ventajas claras en educación, salud ni vivienda. Lo único claro: más gente trabaja en minería.
+3. **Donde coexisten minería formal e informal (zonas de oro: Madre de Dios, Pataz, Ananea, Condesuyos) están las
+   señales más negativas:** menos agua (-13 puntos) y desagüe (-10), menos seguro de salud (-4,5) y 1 año menos de
+   estudio. Las brechas crecen cuando la minería informal es más intensa, pero son solo 40 distritos en la muestra
+   y los intervalos son anchos.
+4. **En los distritos solo informales,** la señal más estable es que, cuando alguien se enferma, se atiende menos
+   en un establecimiento de salud (-2,5 puntos).
+
+![Brechas](figuras/03_brecha_simple_vs_ajustada.png)
+
+## Los datos
+
+| Dato | Fuente | Fecha |
+|---|---|---|
+| Unidades mineras en producción (titular, unidad, distrito, metal) | MINEM, Producción minera por unidad | 2023 y 2024 |
+| Mineros en proceso de formalización (22 599 puntos) | INGEMMET, servicio REINFO (geocatmin) | corte 06-nov-2026 |
+| Estado REINFO (vigente/suspendido), minería ilegal, pasivos ambientales | OEFA, PIFA (servicio MINE_ILEGAL) | nov-2026 |
+| Hogares y personas: vivienda, educación, salud, empleo, gasto | INEI, ENAHO módulos 01, 02, 03, 04, 05 y 34 | 2022, 2023, 2024 |
+| Pobreza y población por distrito (1 874 distritos) | INEI, Mapa de Pobreza Monetaria Provincial y Distrital | 2018 (población 2020) |
+| Límites distritales | INEI vía [juaneladio/peru-geojson](https://github.com/juaneladio/peru-geojson) | – |
+
+Detalle de URLs y capas en [`insumos/mineria/FUENTES.md`](insumos/mineria/FUENTES.md). Se quitaron nombres,
+DNI y RUC de personas naturales.
+
+## Método
+
+1. **Clasificar los 1 874 distritos** ([`01_clasificar_distritos.py`](scripts/01_clasificar_distritos.py)):
+   - *Solo formal*: al menos una unidad metálica del régimen general (gran y mediana minería) con producción en 2023-2024.
+   - *Solo informal*: 10 o más inscripciones de explotación en el REINFO y ninguna unidad grande o mediana.
+   - *Formal + informal*: las dos cosas.
+   - *Presencia menor*: algo de minería sin llegar a lo anterior. *Sin minería*: nada.
+   - *Nivel económico*: quintil del distrito en el Mapa de Pobreza 2018.
+2. **Indicadores ENAHO 2022-2024** ([`02_indicadores_enaho.py`](scripts/02_indicadores_enaho.py)): 101 790 hogares
+   y 332 598 personas. Validación: la pobreza nacional da 27,5 %, 29,0 % y 27,6 %, igual que la cifra oficial.
+3. **Comparar grupos** ([`03_comparar.py`](scripts/03_comparar.py)): promedios ponderados y diferencias frente a
+   *Sin minería* entre zonas parecidas (misma área urbano/rural, región natural, nivel económico y año), con errores
+   agrupados por distrito.
+4. **Gráficos** ([`04_graficos.py`](scripts/04_graficos.py)) y **pruebas de sensibilidad**
+   ([`05_sensibilidad.py`](scripts/05_sensibilidad.py)): umbral REINFO 5 / 10 / 25, solo REINFO vigentes, sin Lima.
+
+Todo se ve paso a paso en [`analisis_mineria_distritos.ipynb`](analisis_mineria_distritos.ipynb).
+
+## Cuadros
+
+**Promedios simples por grupo** (ENAHO 2022-2024)
+
+| indicador                                           | Sin minería   | Solo formal   | Solo informal   | Formal + informal   |
+|:----------------------------------------------------|:--------------|:--------------|:----------------|:--------------------|
+| Afiliados a EsSalud, señal de empleo formal (%)     | 24,6          | 28,5          | 22,0            | 14,3                |
+| Gasto por persona / línea de pobreza (veces)        | 1,7           | 1,8           | 1,6             | 1,7                 |
+| Ocupados que trabajan en minería (%)                | 0,5           | 3,4           | 1,6             | 12,0                |
+| Pobreza extrema (% personas)                        | 5,6           | 4,4           | 5,1             | 9,0                 |
+| Pobreza monetaria (% personas)                      | 28,3          | 25,8          | 27,0            | 28,5                |
+| Analfabetismo (15+ años, %)                         | 5,7           | 5,7           | 7,9             | 11,4                |
+| Años de estudio (25-64 años)                        | 10,2          | 10,4          | 9,2             | 8,0                 |
+| Matriculados (12-16 años, %)                        | 87,1          | 90,6          | 84,7            | 91,8                |
+| Secundaria completa (25-64 años, %)                 | 66,5          | 69,9          | 58,1            | 50,1                |
+| Afiliados al SIS (%)                                | 60,5          | 56,5          | 66,2            | 70,7                |
+| Con algún seguro de salud (%)                       | 88,2          | 87,6          | 89,3            | 85,8                |
+| Con enfermedad crónica (%)                          | 43,6          | 45,8          | 41,3            | 38,0                |
+| Se atendió en un establecimiento cuando enfermó (%) | 30,6          | 30,2          | 26,9            | 27,6                |
+| Agua por red pública (% hogares)                    | 87,5          | 88,0          | 83,1            | 74,5                |
+| Desagüe por red pública (% hogares)                 | 73,7          | 78,2          | 64,7            | 53,5                |
+| Electricidad (% hogares)                            | 95,8          | 97,7          | 95,4            | 93,5                |
+| Hacinamiento (% hogares)                            | 4,1           | 4,7           | 3,6             | 6,1                 |
+| Internet en casa (% hogares)                        | 79,1          | 83,3          | 77,0            | 75,0                |
+| Piso de tierra (% hogares)                          | 20,4          | 14,6          | 28,3            | 34,5                |
+
+**Diferencia frente a distritos sin minería, comparando zonas parecidas** (puntos porcentuales; * = estadísticamente clara)
+
+| indicador                                           | Solo formal   | Solo informal   | Formal + informal   |
+|:----------------------------------------------------|:--------------|:----------------|:--------------------|
+| Afiliados a EsSalud, señal de empleo formal (%)     | +0,3          | +0,1            | -4,4                |
+| Gasto por persona / línea de pobreza (veces)        | -0,1          | -0,1            | -0,1                |
+| Ocupados que trabajan en minería (%)                | +2,5 *        | +1,0 *          | +11,0 *             |
+| Pobreza extrema (% personas)                        | +0,9          | -0,7            | +1,9                |
+| Pobreza monetaria (% personas)                      | +2,7          | -0,2            | +1,3                |
+| Analfabetismo (15+ años, %)                         | +1,0 *        | +0,5            | +1,4                |
+| Años de estudio (25-64 años)                        | -0,5          | -0,3            | -1,0 *              |
+| Matriculados (12-16 años, %)                        | +2,5          | -1,6            | +4,5 *              |
+| Secundaria completa (25-64 años, %)                 | -2,8          | -1,9            | -5,2                |
+| Afiliados al SIS (%)                                | +1,2          | +0,6            | +0,8                |
+| Con algún seguro de salud (%)                       | +0,6          | -0,1            | -4,5                |
+| Con enfermedad crónica (%)                          | +0,2          | -1,6            | -4,0 *              |
+| Se atendió en un establecimiento cuando enfermó (%) | -0,0          | -2,5 *          | -0,9                |
+| Agua por red pública (% hogares)                    | -1,6          | -4,0            | -12,8               |
+| Desagüe por red pública (% hogares)                 | -3,6          | -4,2            | -10,3               |
+| Electricidad (% hogares)                            | -0,2          | +0,1            | -0,6                |
+| Hacinamiento (% hogares)                            | +1,3          | -0,0            | +1,6 *              |
+| Internet en casa (% hogares)                        | +0,2          | +1,1            | +2,0                |
+| Piso de tierra (% hogares)                          | -1,1          | +0,2            | -1,3                |
+
+Hogares en la muestra: sin minería 41 324 (623 distritos), solo formal 2 721 (30), solo informal 14 909 (184),
+formal + informal 2 082 (40).
+
+![Nivel económico](figuras/05_por_nivel_economico.png)
+![Pobreza 2018](figuras/04_pobreza_todos_los_distritos.png)
+![Empleo minero](figuras/02_validacion_empleo_minero.png)
+
+## Límites (léelos antes de citar)
+
+- **La ENAHO no es representativa por distrito.** Por eso solo se comparan grupos de distritos, nunca un distrito suelto.
+- **Asociación, no causa.** No sé cómo estaban estos distritos antes de la minería; la minería suele llegar a zonas
+  que ya eran rurales y pobres.
+- **REINFO no es minería ilegal.** Es el registro de mineros en formalización (11 102 de las concesiones con REINFO
+  están suspendidas). Las capas de minería ilegal de OEFA tienen 358 registros, casi todos en Cajamarca y Amazonas:
+  no cubren Madre de Dios, Puno ni Pataz, así que no sirven para medir la ilegalidad.
+- Muchos mineros informales no se declaran como tales en la encuesta: en distritos solo informales, solo el 1,6 %
+  de los ocupados dice trabajar en minería.
+- El nivel económico usa el punto medio del intervalo de confianza que publica el INEI (no publica un valor puntual).
+- La producción de oro que el MINEM registra por región, sin distrito, no se pudo ubicar.
+
+## Cómo correrlo
+
+```bash
+pip install -r requirements.txt
+jupyter notebook analisis_mineria_distritos.ipynb
+```
+
+Los insumos ya están en `insumos/`. Para volver a bajar la ENAHO: `python insumos/extraer_enaho.py`
+(el INEI bloquea algunas descargas automáticas desde servidores en la nube; desde una laptop funciona).
