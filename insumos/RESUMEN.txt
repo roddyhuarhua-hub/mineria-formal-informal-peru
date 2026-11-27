@@ -1,0 +1,95 @@
+RESUMEN – descargas en _mineria (27 nov 2026)
+=============================================
+Git: se agregó "_mineria/" a .git/info/exclude (no aparece en GitHub Desktop). Sin commits ni push.
+Python usado: C:\Users\huarh\anaconda3\python.exe (pandas 3.0.3). El "python" del PATH es el alias de Microsoft Store y no funciona.
+
+TAREA 1 – ENAHO
+  python extraer_enaho.py 2024 2023 2022  -> OK, 18/18 archivos en enaho\ (6 módulos x 3 años).
+  Los códigos 784=2022, 906=2023, 966=2024 eran correctos (los .dta internos se llaman enaho01-2022-100.dta, -2023-, -2024-). No hubo 404 ni cambios en CODIGOS.
+  Zips originales en crudos\ (~270 MB). Log: enaho_log.txt
+
+TAREA 2 – Minería (detalle de URLs, capas y columnas en mineria\FUENTES.md)
+  a) REINFO: OK desde INGEMMET (no hizo falta OEFA). 22 599 puntos, corte 06-nov-2026. Sin columnas de nombre/RUC.
+     NO tiene campo vigente/suspendido ni ubigeo en INGEMMET; el estado REINFO está en oefa_concesiones_reinfo.csv (por concesión).
+  b) OEFA MINE_ILEGAL: un solo servicio (SERV_INF_MIN_ILE_CONS), 12 capas (2 grupos). Bajadas las 10 capas con datos.
+     Ilegal propiamente: ilegal_mineria_ilegal_gores.csv (176) e ilegal_principios_oportunidad.csv (182).
+     Las capas no tienen texto de descripción en el servidor; la descripción en FUENTES.md se deduce de nombres/campos.
+     El servicio SERV_MIN_ILEGAL_INFO_REINFO_ALOJ mencionado en el encargo no existe hoy en esa carpeta.
+  c) MINEM producción 2023 y 2024: OK (.7z originales + 6 Excel + 2 CSV). Incluye metálica, no metálica y carbón.
+     Ojo: sumar todas las etapas cuenta doble; ver FUENTES.md. Sin ubigeo ni coordenadas en los Excel.
+     Geocatmin: NO hay un servicio completo de "unidades mineras en producción". unidades_geocatmin.csv es la capa
+     "Proyectos Mineros" (157 yacimientos, a feb-2023; 50 con estado Produccion). También se bajaron UEAs (547) y proyectos de inversión (104).
+  d) INEI Mapa de Pobreza 2018: OK, Anexo Estadístico (Excel) + mapa_pobreza_2018.csv con 1 874 distritos.
+     El INEI NO publica % puntual de pobreza en el anexo: solo IC 95 % (inferior/superior), grupo robusto y ranking.
+     Población = proyectada a junio 2020. Pachangara (150906) sin grupo robusto (no está en Anexo1).
+
+PROBLEMAS / LIMITACIONES
+  - Los servicios de geocatmin no aceptan paginación (resultOffset): se bajó por lotes de OBJECTID; todos los conteos cuadran con returnCountOnly.
+  - En reinfo.csv algunos Ñ/° vienen como "?" desde el servidor.
+  - Polígonos: lon/lat es el centroide calculado por mí, no un punto oficial.
+
+ARCHIVOS (ruta, tamaño, filas)
+crudos/784-Modulo01.zip                                                         18.36 MB  
+crudos/784-Modulo02.zip                                                         15.62 MB  
+crudos/784-Modulo03.zip                                                         21.97 MB  
+crudos/784-Modulo04.zip                                                         25.05 MB  
+crudos/784-Modulo05.zip                                                         27.53 MB  
+crudos/784-Modulo34.zip                                                         26.13 MB  
+crudos/906-Modulo01.zip                                                          6.50 MB  
+crudos/906-Modulo02.zip                                                          4.09 MB  
+crudos/906-Modulo03.zip                                                         10.26 MB  
+crudos/906-Modulo04.zip                                                         12.21 MB  
+crudos/906-Modulo05.zip                                                         15.39 MB  
+crudos/906-Modulo34.zip                                                         14.20 MB  
+crudos/966-Modulo01.zip                                                          8.38 MB  
+crudos/966-Modulo02.zip                                                          5.79 MB  
+crudos/966-Modulo03.zip                                                         11.88 MB  
+crudos/966-Modulo04.zip                                                         14.15 MB  
+crudos/966-Modulo05.zip                                                         16.72 MB  
+crudos/966-Modulo34.zip                                                         15.94 MB  
+enaho/educacion300_2022.csv.gz                                                   1.37 MB  110257
+enaho/educacion300_2023.csv.gz                                                   1.34 MB  108354
+enaho/educacion300_2024.csv.gz                                                   1.26 MB  106619
+enaho/empleo500_2022.csv.gz                                                      1.45 MB  87661
+enaho/empleo500_2023.csv.gz                                                      1.48 MB  86654
+enaho/empleo500_2024.csv.gz                                                      1.45 MB  85992
+enaho/hogar100_2022.csv.gz                                                       0.69 MB  44122
+enaho/hogar100_2023.csv.gz                                                       0.75 MB  44378
+enaho/hogar100_2024.csv.gz                                                       0.77 MB  44731
+enaho/personas200_2022.csv.gz                                                    0.79 MB  121253
+enaho/personas200_2023.csv.gz                                                    0.77 MB  119747
+enaho/personas200_2024.csv.gz                                                    0.75 MB  117721
+enaho/salud400_2022.csv.gz                                                       1.24 MB  114709
+enaho/salud400_2023.csv.gz                                                       1.22 MB  112530
+enaho/salud400_2024.csv.gz                                                       1.18 MB  110451
+enaho/sumaria_2022.csv.gz                                                        0.71 MB  34213
+enaho/sumaria_2023.csv.gz                                                        0.71 MB  33886
+enaho/sumaria_2024.csv.gz                                                        0.67 MB  33691
+mineria/FUENTES.md                                                               0.01 MB  
+mineria/geocatmin_proyectos_inversion.csv                                        0.14 MB  104
+mineria/geocatmin_ueas.csv                                                       0.06 MB  547
+mineria/ilegal_mineria_ilegal_gores.csv                                          0.02 MB  176
+mineria/ilegal_principios_oportunidad.csv                                        0.03 MB  182
+mineria/inei_original/Anexo_Estadistico_MapaPobreza2018.xlsx                     0.55 MB  
+mineria/mapa_pobreza_2018.csv                                                    0.15 MB  1874
+mineria/minem_original/2023/Extracción carbonífera Ene - Dic 2023.xlsx           2.82 MB  
+mineria/minem_original/2023/Extracción no metálica Ene - Dic 2023.xlsx           0.08 MB  
+mineria/minem_original/2023/Producción metálica Ene - Dic 2023.xlsx              0.16 MB  
+mineria/minem_original/2024/Extracción carbonífera Ene - Dic 2024.xlsx           2.82 MB  
+mineria/minem_original/2024/Extracción no metálica Ene - Dic 2024.xlsx           0.07 MB  
+mineria/minem_original/2024/Producción Metálica Ene - Dic 2024.xlsx              0.16 MB  
+mineria/minem_original/5472883-2023.7z                                           0.37 MB  
+mineria/minem_original/5472883-2024.7z                                           0.39 MB  
+mineria/oefa_concesiones_reinfo.csv                                              2.02 MB  14866
+mineria/oefa_depositos_concentrados.csv                                          0.01 MB  30
+mineria/oefa_depositos_relave.csv                                                0.03 MB  107
+mineria/oefa_mineria_formal_gores.csv                                            0.10 MB  708
+mineria/oefa_mineria_formal_ica.csv                                              0.00 MB  53
+mineria/oefa_pasivos_ambientales_2025.csv                                        1.70 MB  6026
+mineria/oefa_pequeno_productor_minero.csv                                        1.70 MB  11870
+mineria/oefa_productor_minero_artesanal.csv                                      0.00 MB  53
+mineria/produccion_unidades_2023.csv                                             0.37 MB  1275
+mineria/produccion_unidades_2024.csv                                             0.36 MB  1246
+mineria/reinfo.csv                                                               2.99 MB  22599
+mineria/unidades_geocatmin.csv                                                   0.18 MB  157
+Scripts: extraer_enaho.py, bajar_arcgis.py, minem_a_csv.py, pobreza_a_csv.py. Logs: enaho_log.txt, arcgis_log.txt (incluye el primer intento fallido de REINFO por paginación), arcgis_log2.txt.
