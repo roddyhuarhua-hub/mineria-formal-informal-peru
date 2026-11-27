@@ -29,6 +29,25 @@ con datos públicos y dejé que los números hablen.
 
 ![Brechas](figuras/03_brecha_simple_vs_ajustada.png)
 
+## Casos emblemáticos: gran minería vs. oro informal
+
+Comparación sin Lima Metropolitana ni Callao ([`06_casos_emblematicos.py`](scripts/06_casos_emblematicos.py)).
+**Gran minería** = distritos sede de Las Bambas (Challhuahuacho), Constancia (Velille, Chumbivilcas),
+Cuajone y Quellaveco (Torata), Toquepala (Ilabaya), Yanacocha (Cajamarca, La Encañada), Cerro Corona (Hualgayoc),
+Antamina (San Marcos), Antapaccay (Espinar) y Cerro Verde (Yarabamba). **Oro informal** = distritos con 10 o más
+REINFO en Madre de Dios, Pataz y Sandia-Carabaya-Ananea (Puno).
+
+![Casos](figuras/06_casos_emblematicos.png)
+
+- **Oro informal (20 distritos rurales, 1 030 hogares):** no hay más pobreza monetaria que en zonas parecidas,
+  pero sí menos seguro de salud (-10 puntos), menos EsSalud (-11), menos atención en establecimientos (-4) y un año
+  menos de estudio. Hay dinero, pero no Estado ni empleo formal.
+- **Gran minería (9 distritos sede sin la ciudad de Cajamarca, 597 hogares):** ni daño ni beneficio claro en los
+  hogares; más empleo minero (+3,5 puntos) y casi un año menos de estudio (-0,9). Con la ciudad de Cajamarca aparecen
+  más agua e internet, pero eso es efecto de la ciudad.
+- La pobreza 2018 de los distritos sede va de 1-11 % (Torata) a 67-82 % (La Encañada): la gran minería convive con
+  realidades muy distintas. Ficha completa en [`tablas/casos_ficha_distritos.csv`](tablas/casos_ficha_distritos.csv).
+
 ## Los datos
 
 | Dato | Fuente | Fecha |

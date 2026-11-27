@@ -1,0 +1,41 @@
+ubigeo,caso,nombre,departamento,provincia,distrito,poblacion_proy_2020,pobreza_ic95_inf,pobreza_ic95_sup,unidades_gran_mediana,reinfo_explotacion,hogares_enaho
+180106,Gran minería,"Torata (Cuajone, Quellaveco)",MOQUEGUA,MARISCAL NIETO,TORATA,6753.0,0.9,11.2,3,1,137.0
+230302,Gran minería,Ilabaya (Toquepala),TACNA,JORGE BASADRE,ILABAYA,6663.0,2.9,8.1,2,1,130.0
+040127,Gran minería,Yarabamba (Cerro Verde),AREQUIPA,AREQUIPA,YARABAMBA,1528.0,6.0,19.4,1,5,23.0
+021014,Gran minería,San Marcos (Antamina),ÁNCASH,HUARI,SAN MARCOS,19498.0,14.2,35.4,2,8,24.0
+060101,Gran minería,Cajamarca (Yanacocha),CAJAMARCA,CAJAMARCA,CAJAMARCA,245137.0,15.1,24.4,1,6,558.0
+080801,Gran minería,Espinar (Antapaccay),CUSCO,ESPINAR,ESPINAR,38886.0,16.1,35.7,1,3,127.0
+080708,Gran minería,Velille (Constancia),CUSCO,CHUMBIVILCAS,VELILLE,8472.0,26.1,51.4,1,83,6.0
+030506,Gran minería,Challhuahuacho (Las Bambas),APURÍMAC,COTABAMBAS,CHALLHUAHUACHO,17772.0,28.6,49.4,1,27,68.0
+060703,Gran minería,Hualgayoc (Cerro Corona),CAJAMARCA,HUALGAYOC,HUALGAYOC,16252.0,39.6,60.9,1,18,37.0
+060105,Gran minería,La Encañada (Yanacocha),CAJAMARCA,CAJAMARCA,ENCAÑADA,20052.0,67.5,82.3,1,27,45.0
+170203,Oro informal,Madre De Dios (Manu),MADRE DE DIOS,MANU,MADRE DE DIOS,6553.0,0.2,3.6,5,465,65.0
+170103,Oro informal,Las Piedras (Tambopata),MADRE DE DIOS,TAMBOPATA,LAS PIEDRAS,18553.0,2.5,7.2,0,17,147.0
+170101,Oro informal,Tambopata (Tambopata),MADRE DE DIOS,TAMBOPATA,TAMBOPATA,100011.0,3.1,6.4,0,68,950.0
+170102,Oro informal,Inambari (Tambopata),MADRE DE DIOS,TAMBOPATA,INAMBARI,15132.0,3.3,8.1,6,487,171.0
+170204,Oro informal,Huepetuhe (Manu),MADRE DE DIOS,MANU,HUEPETUHE,10645.0,3.9,9.7,17,448,140.0
+170104,Oro informal,Laberinto (Tambopata),MADRE DE DIOS,TAMBOPATA,LABERINTO,6518.0,5.2,14.7,3,262,70.0
+211002,Oro informal,Ananea (San Antonio De Putina),PUNO,SAN ANTONIO DE PUTINA,ANANEA,11551.0,6.0,25.0,18,303,74.0
+211205,Oro informal,Phara (Sandia),PUNO,SANDIA,PHARA,6145.0,16.5,46.8,1,535,0.0
+211208,Oro informal,Yanahuaya (Sandia),PUNO,SANDIA,YANAHUAYA,2127.0,16.5,46.8,1,102,23.0
+211201,Oro informal,Sandia (Sandia),PUNO,SANDIA,SANDIA,11446.0,21.3,47.3,0,109,16.0
+211202,Oro informal,Cuyocuyo (Sandia),PUNO,SANDIA,CUYOCUYO,5633.0,23.4,48.8,0,31,0.0
+130808,Oro informal,Parcoy (Pataz),LA LIBERTAD,PATAZ,PARCOY,21147.0,23.5,41.6,3,108,42.0
+210309,Oro informal,San Gabán (Carabaya),PUNO,CARABAYA,SAN GABÁN,8135.0,23.7,50.5,0,67,0.0
+130810,Oro informal,Pias (Pataz),LA LIBERTAD,PATAZ,PIAS,1902.0,25.4,45.6,0,35,0.0
+211209,Oro informal,Alto Inambari (Sandia),PUNO,SANDIA,ALTO INAMBARI,7480.0,25.9,47.1,0,628,23.0
+130809,Oro informal,Pataz (Pataz),LA LIBERTAD,PATAZ,PATAZ,10782.0,27.1,43.9,2,358,41.0
+210303,Oro informal,Ayapata (Carabaya),PUNO,CARABAYA,AYAPATA,9627.0,27.3,60.3,0,85,0.0
+130801,Oro informal,Tayabamba (Pataz),LA LIBERTAD,PATAZ,TAYABAMBA,13862.0,28.2,47.5,1,32,31.0
+210307,Oro informal,Ituata (Carabaya),PUNO,CARABAYA,ITUATA,8569.0,30.2,65.9,0,385,41.0
+210306,Oro informal,Crucero (Carabaya),PUNO,CARABAYA,CRUCERO,10095.0,30.2,58.5,0,33,17.0
+210310,Oro informal,Usicayos (Carabaya),PUNO,CARABAYA,USICAYOS,8586.0,33.8,62.5,0,23,18.0
+211203,Oro informal,Limbani (Sandia),PUNO,SANDIA,LIMBANI,3269.0,34.1,56.7,0,295,23.0
+211206,Oro informal,Quiaca (Sandia),PUNO,SANDIA,QUIACA,2308.0,34.1,56.7,1,50,0.0
+211005,Oro informal,Sina (San Antonio De Putina),PUNO,SAN ANTONIO DE PUTINA,SINA,1844.0,35.2,67.9,0,69,0.0
+211204,Oro informal,Patambuco (Sandia),PUNO,SANDIA,PATAMBUCO,4212.0,37.0,66.3,0,57,24.0
+130802,Oro informal,Buldibuyo (Pataz),LA LIBERTAD,PATAZ,BULDIBUYO,4229.0,41.4,59.5,0,160,40.0
+130805,Oro informal,Huaylillas (Pataz),LA LIBERTAD,PATAZ,HUAYLILLAS,1116.0,42.7,61.7,0,27,0.0
+130807,Oro informal,Ongón (Pataz),LA LIBERTAD,PATAZ,ONGÓN,1360.0,48.0,70.1,0,149,0.0
+210304,Oro informal,Coasa (Carabaya),PUNO,CARABAYA,COASA,5932.0,49.5,81.8,0,271,7.0
+130803,Oro informal,Chillia (Pataz),LA LIBERTAD,PATAZ,CHILLIA,13046.0,61.7,77.7,0,46,17.0

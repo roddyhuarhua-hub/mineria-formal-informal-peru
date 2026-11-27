@@ -1,0 +1,14 @@
+indicador,variable,Sin minería,Gran minería,Oro informal,dif_zona_Gran minería,p_zona_Gran minería,dif_zona_Oro informal,p_zona_Oro informal,dif_zona_y_pobreza_Gran minería,p_zona_y_pobreza_Gran minería,dif_zona_y_pobreza_Oro informal,p_zona_y_pobreza_Oro informal
+Pobreza monetaria (%),pobre,30.1804,31.1346,31.0741,-0.257,0.9439,-0.0624,0.9927,2.8254,0.1319,1.2412,0.7707
+Gasto por persona / línea de pobreza,gasto_vs_linea,1.6102,1.6175,1.5893,-0.0007,0.9951,-0.0333,0.7881,-0.0482,0.5492,-0.0823,0.304
+Ocupados en minería (%),trabaja_en_mineria,0.5586,4.4602,13.6261,3.5449,0.0006,12.8763,0.0072,3.4251,0.0006,12.7755,0.0059
+"EsSalud, señal de empleo formal (%)",essalud,16.2746,14.0496,4.5064,-1.835,0.4271,-10.7152,0.0,-2.2483,0.2215,-11.6473,0.0004
+Años de estudio (25-64),anios_educacion,8.6389,7.7564,7.4373,-0.9028,0.0332,-1.1105,0.0031,-0.9418,0.0021,-1.3606,0.0015
+"Secundaria completa (25-64, %)",secundaria_completa,51.1917,48.0321,44.3746,-4.0058,0.3167,-5.8579,0.0841,-4.3615,0.1741,-8.1508,0.0411
+Matrícula 12-16 años (%),matriculado,85.7809,91.1898,85.6862,3.6636,0.3483,-1.2191,0.8774,4.2976,0.3154,-1.9377,0.7991
+Con seguro de salud (%),con_seguro,90.998,88.0744,81.1745,-3.1993,0.2571,-9.9209,0.0366,-3.0777,0.2273,-9.6158,0.0269
+Se atendió en establecimiento al enfermar (%),atendido_en_establecimiento,28.0944,24.109,22.3976,-2.6535,0.5334,-4.2226,0.0366,-2.8467,0.4752,-4.5455,0.0171
+Agua por red pública (%),agua_red_publica,83.9713,88.428,70.255,3.3889,0.2298,-13.0798,0.4517,1.0247,0.7834,-11.7431,0.4887
+Desagüe por red pública (%),desague_red_publica,57.3412,57.2439,46.6248,0.2097,0.9695,-9.1648,0.5472,-2.9261,0.5041,-8.9048,0.5763
+Piso de tierra (%),piso_de_tierra,35.3334,44.3972,39.6832,-0.5292,0.9227,0.453,0.9094,1.3829,0.7372,2.647,0.4157
+Internet en casa (%),internet,70.8965,73.7514,66.2741,4.3063,0.0887,-2.8839,0.3336,2.2124,0.3916,-4.0061,0.0248
