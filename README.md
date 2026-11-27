@@ -4,6 +4,8 @@
 
 ![Mapa](figuras/01_mapa_grupos.png)
 
+**Video (74 s, voz generada con IA a partir de mi voz):** [\`reel/reel.mp4\`](reel/reel.mp4)
+
 ## La pregunta
 
 ¿Los distritos con minería formal tienen mejores indicadores de **educación, salud y vivienda**?
