@@ -1,0 +1,36 @@
+comparacion,dimension,grupo,promedio,hogares,distritos,diferencia_zonas_parecidas,ic_inf,ic_sup,p_valor
+grupos,Índice de bienestar,Sin minería,0.6033,32429,585,,,,
+grupos,Índice de bienestar,Solo formal,0.672,2365,29,0.0313,-0.0023,0.0648,0.0679
+grupos,Índice de bienestar,Solo informal,0.6185,14114,181,-0.0116,-0.0316,0.0083,0.2536
+grupos,Índice de bienestar,Formal + informal,0.5611,2053,40,-0.0474,-0.0942,-0.0006,0.0469
+grupos,Educación,Sin minería,0.4912,32429,585,,,,
+grupos,Educación,Solo formal,0.5795,2365,29,0.0465,0.0088,0.0841,0.0156
+grupos,Educación,Solo informal,0.5121,14114,181,-0.0083,-0.0352,0.0186,0.5446
+grupos,Educación,Formal + informal,0.4624,2053,40,-0.0348,-0.0772,0.0075,0.1066
+grupos,Salud (seguro),Sin minería,0.9101,32429,585,,,,
+grupos,Salud (seguro),Solo formal,0.8663,2365,29,-0.0407,-0.0691,-0.0122,0.0051
+grupos,Salud (seguro),Solo informal,0.8932,14114,181,-0.0128,-0.029,0.0034,0.1212
+grupos,Salud (seguro),Formal + informal,0.8527,2053,40,-0.0583,-0.1246,0.008,0.0846
+grupos,Vivienda,Sin minería,0.7467,32429,585,,,,
+grupos,Vivienda,Solo formal,0.8756,2365,29,0.0477,0.0206,0.0748,0.0006
+grupos,Vivienda,Solo informal,0.7837,14114,181,-0.0127,-0.0391,0.0137,0.3451
+grupos,Vivienda,Formal + informal,0.7292,2053,40,-0.0412,-0.1335,0.0511,0.3814
+grupos,Ingreso,Sin minería,0.5636,32429,585,,,,
+grupos,Ingreso,Solo formal,0.6286,2365,29,0.05,0.02,0.08,0.0011
+grupos,Ingreso,Solo informal,0.5784,14114,181,0.0029,-0.0152,0.0209,0.7539
+grupos,Ingreso,Formal + informal,0.5759,2053,40,0.012,-0.0151,0.039,0.3862
+casos,Índice de bienestar,Sin minería,0.6033,32429,585,,,,
+casos,Índice de bienestar,Gran minería,0.5633,592,9,-0.0329,-0.0677,0.0018,0.0634
+casos,Índice de bienestar,Oro informal,0.5239,1008,20,-0.0728,-0.1422,-0.0034,0.0398
+casos,Educación,Sin minería,0.4912,32429,585,,,,
+casos,Educación,Gran minería,0.4507,592,9,-0.0375,-0.0823,0.0072,0.1003
+casos,Educación,Oro informal,0.4292,1008,20,-0.0581,-0.1071,-0.0091,0.0201
+casos,Salud (seguro),Sin minería,0.9101,32429,585,,,,
+casos,Salud (seguro),Gran minería,0.8779,592,9,-0.0345,-0.0904,0.0214,0.2267
+casos,Salud (seguro),Oro informal,0.8054,1008,20,-0.1057,-0.2055,-0.0058,0.038
+casos,Vivienda,Sin minería,0.7467,32429,585,,,,
+casos,Vivienda,Gran minería,0.7713,592,9,0.0232,-0.0166,0.063,0.2526
+casos,Vivienda,Oro informal,0.6922,1008,20,-0.0469,-0.205,0.1112,0.5612
+casos,Ingreso,Sin minería,0.5636,32429,585,,,,
+casos,Ingreso,Gran minería,0.5593,592,9,-0.0014,-0.0383,0.0354,0.9393
+casos,Ingreso,Oro informal,0.5549,1008,20,-0.007,-0.0615,0.0474,0.7998

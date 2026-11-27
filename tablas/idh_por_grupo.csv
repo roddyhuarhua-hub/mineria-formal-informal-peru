@@ -1,0 +1,57 @@
+anio,grupo,indicador,variable,distritos,promedio,comparacion,dif_mismo_departamento,ic_inf,ic_sup,p_valor
+2017,Sin minería,IDH,idh,881,0.5574,grupos,,,,
+2017,Solo formal,IDH,idh,40,0.6194,grupos,0.0758,0.0115,0.14,0.0208
+2017,Solo informal,IDH,idh,232,0.5812,grupos,0.0073,-0.0156,0.0302,0.5336
+2017,Formal + informal,IDH,idh,47,0.5257,grupos,-0.0395,-0.0715,-0.0074,0.016
+2017,Sin minería,Esperanza de vida (años),esperanza_vida,881,76.4435,grupos,,,,
+2017,Solo formal,Esperanza de vida (años),esperanza_vida,40,77.6142,grupos,0.1623,-0.2278,0.5525,0.4148
+2017,Solo informal,Esperanza de vida (años),esperanza_vida,232,77.1894,grupos,0.0578,-0.2223,0.338,0.6857
+2017,Formal + informal,Esperanza de vida (años),esperanza_vida,47,76.0297,grupos,-1.0507,-1.5727,-0.5286,0.0001
+2017,Sin minería,Años de educación,anios_educacion,881,7.6884,grupos,,,,
+2017,Solo formal,Años de educación,anios_educacion,40,8.2755,grupos,1.0347,-0.1171,2.1865,0.0783
+2017,Solo informal,Años de educación,anios_educacion,232,7.8567,grupos,-0.0581,-0.5114,0.3951,0.8015
+2017,Formal + informal,Años de educación,anios_educacion,47,6.7912,grupos,-0.9274,-1.6168,-0.238,0.0084
+2017,Sin minería,Ingreso por persona (S/ al mes),ingreso_pc,881,676.922,grupos,,,,
+2017,Solo formal,Ingreso por persona (S/ al mes),ingreso_pc,40,833.813,grupos,191.1957,46.3069,336.0846,0.0097
+2017,Solo informal,Ingreso por persona (S/ al mes),ingreso_pc,232,728.5031,grupos,9.2375,-45.5096,63.9846,0.7409
+2017,Formal + informal,Ingreso por persona (S/ al mes),ingreso_pc,47,617.0787,grupos,-88.4941,-167.5533,-9.4349,0.0282
+2017,Sin minería,IDH,idh,881,0.5574,casos,,,,
+2017,Gran minería,IDH,idh,9,0.5114,casos,0.0019,-0.0356,0.0393,0.9215
+2017,Oro informal,IDH,idh,29,0.5023,casos,-0.0511,-0.0981,-0.0041,0.0331
+2017,Sin minería,Esperanza de vida (años),esperanza_vida,881,76.4435,casos,,,,
+2017,Gran minería,Esperanza de vida (años),esperanza_vida,9,76.2588,casos,-0.177,-0.855,0.501,0.6089
+2017,Oro informal,Esperanza de vida (años),esperanza_vida,29,74.435,casos,-1.8774,-2.2977,-1.457,0.0
+2017,Sin minería,Años de educación,anios_educacion,881,7.6884,casos,,,,
+2017,Gran minería,Años de educación,anios_educacion,9,6.4782,casos,-0.1948,-0.8937,0.5041,0.5849
+2017,Oro informal,Años de educación,anios_educacion,29,6.6718,casos,-1.1423,-2.0457,-0.239,0.0132
+2017,Sin minería,Ingreso por persona (S/ al mes),ingreso_pc,881,676.922,casos,,,,
+2017,Gran minería,Ingreso por persona (S/ al mes),ingreso_pc,9,619.9149,casos,39.5416,-89.6771,168.7603,0.5487
+2017,Oro informal,Ingreso por persona (S/ al mes),ingreso_pc,29,571.4624,casos,-114.5549,-229.9625,0.8528,0.0517
+2024,Sin minería,IDH,idh,881,0.5804,grupos,,,,
+2024,Solo formal,IDH,idh,40,0.64,grupos,0.0675,0.0034,0.1316,0.039
+2024,Solo informal,IDH,idh,232,0.6089,grupos,0.0055,-0.0151,0.0262,0.5998
+2024,Formal + informal,IDH,idh,47,0.5533,grupos,-0.0418,-0.0711,-0.0125,0.0051
+2024,Sin minería,Esperanza de vida (años),esperanza_vida,881,77.3183,grupos,,,,
+2024,Solo formal,Esperanza de vida (años),esperanza_vida,40,78.7555,grupos,0.0789,-0.4611,0.6189,0.7746
+2024,Solo informal,Esperanza de vida (años),esperanza_vida,232,78.1319,grupos,0.0425,-0.2462,0.3312,0.7729
+2024,Formal + informal,Esperanza de vida (años),esperanza_vida,47,77.0429,grupos,-1.2907,-2.0119,-0.5696,0.0005
+2024,Sin minería,Años de educación,anios_educacion,881,8.1685,grupos,,,,
+2024,Solo formal,Años de educación,anios_educacion,40,9.0544,grupos,1.2239,-0.0153,2.463,0.0529
+2024,Solo informal,Años de educación,anios_educacion,232,8.5264,grupos,0.014,-0.405,0.4329,0.9479
+2024,Formal + informal,Años de educación,anios_educacion,47,7.6511,grupos,-0.6615,-1.2096,-0.1133,0.018
+2024,Sin minería,Ingreso por persona (S/ al mes),ingreso_pc,881,693.6969,grupos,,,,
+2024,Solo formal,Ingreso por persona (S/ al mes),ingreso_pc,40,823.6191,grupos,142.366,26.7455,257.9866,0.0158
+2024,Solo informal,Ingreso por persona (S/ al mes),ingreso_pc,232,758.93,grupos,1.6999,-48.253,51.6527,0.9468
+2024,Formal + informal,Ingreso por persona (S/ al mes),ingreso_pc,47,640.1766,grupos,-84.9035,-154.8137,-14.9934,0.0173
+2024,Sin minería,IDH,idh,881,0.5804,casos,,,,
+2024,Gran minería,IDH,idh,9,0.5503,casos,-0.0016,-0.0352,0.0321,0.9267
+2024,Oro informal,IDH,idh,29,0.534,casos,-0.0534,-0.0895,-0.0173,0.0037
+2024,Sin minería,Esperanza de vida (años),esperanza_vida,881,77.3183,casos,,,,
+2024,Gran minería,Esperanza de vida (años),esperanza_vida,9,79.0894,casos,-0.0895,-0.7795,0.6004,0.7992
+2024,Oro informal,Esperanza de vida (años),esperanza_vida,29,75.736,casos,-1.454,-1.8121,-1.0959,0.0
+2024,Sin minería,Años de educación,anios_educacion,881,8.1685,casos,,,,
+2024,Gran minería,Años de educación,anios_educacion,9,6.8801,casos,-0.1997,-1.0346,0.6352,0.6393
+2024,Oro informal,Años de educación,anios_educacion,29,7.5531,casos,-0.9678,-1.7751,-0.1605,0.0188
+2024,Sin minería,Ingreso por persona (S/ al mes),ingreso_pc,881,693.6969,casos,,,,
+2024,Gran minería,Ingreso por persona (S/ al mes),ingreso_pc,9,667.3745,casos,24.2925,-105.2235,153.8085,0.7132
+2024,Oro informal,Ingreso por persona (S/ al mes),ingreso_pc,29,585.1409,casos,-117.9664,-198.9373,-36.9956,0.0043

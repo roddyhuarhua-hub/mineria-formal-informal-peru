@@ -50,6 +50,32 @@ Maldonado, que pesan mucho en la muestra y no son zonas mineras como las demás 
 - La pobreza 2018 de los distritos sede va de 1-11 % (Torata) a 67-82 % (La Encañada): la gran minería convive con
   realidades muy distintas. Ficha completa en [`tablas/casos_ficha_distritos.csv`](tablas/casos_ficha_distritos.csv).
 
+## Más allá del ingreso: índice de bienestar e IDH
+
+El desarrollo no es solo ingreso, así que miro dos medidas que juntan educación, salud e ingreso (sin Lima ni Callao).
+
+**1. Índice de bienestar propio (ENAHO 2022-2024)** ([`07_indice_bienestar.py`](scripts/07_indice_bienestar.py)):
+media geométrica de cuatro dimensiones en escala 0-1 (educación, seguro de salud, servicios de la vivienda e
+ingreso frente a la línea de pobreza). No es el IDH oficial: es un índice construido con la misma lógica.
+
+![Índice de bienestar](figuras/07_indice_bienestar.png)
+
+**2. IDH distrital oficial (PNUD, Informe sobre Desarrollo Humano 2025)** ([`08_idh_pnud.py`](scripts/08_idh_pnud.py)):
+comparo cada grupo con los distritos sin minería **del mismo departamento**, ponderando por población.
+
+![IDH PNUD](figuras/08_idh_pnud.png)
+
+- **Oro informal (29 distritos):** IDH 5 puntos menor (-0,053), 1,5 años menos de esperanza de vida, 1 año menos de
+  educación y S/ 118 menos de ingreso por persona al mes. Es el contraste más fuerte de todo el estudio, y coincide
+  con el índice propio (-7 puntos, sobre todo en educación y salud).
+- **Gran minería (9 distritos sede, sin la ciudad de Cajamarca):** IDH igual a sus vecinos (-0,002, no significativo).
+  Entre 2017 y 2024 subió algo más (+0,039 frente a +0,023), pero la diferencia es pequeña.
+- **Solo formal (41 distritos):** IDH 7 puntos mayor (+0,068) y S/ 142 más de ingreso.
+- **Formal + informal (zonas de oro):** IDH 4 puntos menor y 1,3 años menos de esperanza de vida.
+- Ojo: el IDH distrital del PNUD es una **estimación modelada** (por ejemplo, Torata aparece con 91,5 años de
+  esperanza de vida), útil para comparar, no un censo. Tablas: [`idh_por_grupo.csv`](tablas/idh_por_grupo.csv),
+  [`idh_cambio_2017_2024.csv`](tablas/idh_cambio_2017_2024.csv), [`idh_casos_ficha_2024.csv`](tablas/idh_casos_ficha_2024.csv).
+
 ## Los datos
 
 | Dato | Fuente | Fecha |
