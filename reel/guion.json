@@ -1,0 +1,55 @@
+{
+  "titulo": "Minería formal e informal: ¿qué dicen los datos?",
+  "fuente": "MINEM, INGEMMET, INEI (ENAHO 2022-24)",
+  "escenas": [
+    {
+      "frase": "Se dice que la minería formal trae desarrollo y que la informal solo deja daño. Quise comprobarlo con datos, sin forzar la respuesta.",
+      "cifra": "1 874",
+      "etiqueta": "distritos clasificados",
+      "imagen": "recursos/escena_1.png",
+      "dato": "datos/distritos_clasificados.csv: 1 874 filas"
+    },
+    {
+      "frase": "Crucé la producción minera del MINEM con más de veintidós mil inscripciones del REINFO. Doscientos treinta y cinco distritos tienen solo minería informal, cuarenta y uno solo formal, y cuarenta y siete, las dos.",
+      "cifra": "235",
+      "etiqueta": "distritos solo informales, 41 solo formales y 47 con ambas",
+      "imagen": "recursos/escena_2.png",
+      "dato": "reinfo.csv 22 599 filas; grupos: Solo informal 235, Solo formal 41, Formal + informal 47"
+    },
+    {
+      "frase": "Luego usé la ENAHO de dos mil veintidós a dos mil veinticuatro, más de cien mil hogares. A primera vista, en los distritos informales hay nueve puntos menos de hogares con desagüe.",
+      "cifra": "-9 puntos",
+      "etiqueta": "de desagüe, a primera vista",
+      "imagen": "recursos/escena_3.png",
+      "dato": "promedios_por_grupo.csv desagüe: sin minería 73,7, solo informal 64,7 (101 790 hogares)"
+    },
+    {
+      "frase": "Pero al comparar zonas parecidas, rural con rural y del mismo nivel de pobreza, la brecha baja a cuatro puntos y deja de ser clara.",
+      "cifra": "-4 puntos",
+      "etiqueta": "comparando zonas parecidas",
+      "imagen": "recursos/escena_4.png",
+      "dato": "diferencias_ajustadas.csv zona y pobreza, solo informal, desagüe -4,2 (p > 0,05)"
+    },
+    {
+      "frase": "¿Y la minería formal? Sus distritos eran menos pobres en dos mil dieciocho, pero hoy sus hogares no tienen mejor educación, salud ni vivienda que zonas parecidas.",
+      "cifra": "22 %",
+      "etiqueta": "pobreza 2018 del distrito típico solo formal (35 % sin minería)",
+      "imagen": "recursos/escena_5.png",
+      "dato": "pobreza_2018 mediana: solo formal 22, sin minería 35; diferencias ajustadas solo formal: ninguna clara salvo empleo minero"
+    },
+    {
+      "frase": "Las señales negativas aparecen donde conviven las dos, en zonas de oro como Madre de Dios o Pataz: menos agua y desagüe, y un año menos de estudio.",
+      "cifra": "-1 año",
+      "etiqueta": "de estudio donde conviven formal e informal",
+      "imagen": "recursos/escena_6.png",
+      "dato": "diferencias_ajustadas.csv formal + informal: años de estudio -1,0 (p < 0,05); agua -12,8 y desagüe -10,3 (no claras)"
+    },
+    {
+      "frase": "Los datos no confirman el discurso fácil. Para relaciones comunitarias, la lección es mirar el territorio, no la etiqueta. Todo el análisis está en mi GitHub.",
+      "cifra": "GitHub",
+      "etiqueta": "notebook, datos y cuadros abiertos",
+      "imagen": "recursos/escena_7.png",
+      "dato": "README"
+    }
+  ]
+}
