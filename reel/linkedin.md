@@ -7,7 +7,7 @@ Clasifiqué los 1 874 distritos del Perú con la producción minera del MINEM y 
 Lo que encontré:
 🔹 Las brechas simples engañan: los distritos con minería informal tienen 9 puntos menos de desagüe, pero frente a zonas parecidas (rural con rural, mismo nivel de pobreza) la brecha baja a 4 y deja de ser clara.
 🔹 Los distritos con solo minería formal eran menos pobres en 2018, pero hoy sus hogares no muestran mejor educación, salud ni vivienda que zonas parecidas.
-🔹 Las señales negativas aparecen donde conviven las dos, en zonas de oro como Madre de Dios o Pataz: menos agua y desagüe, y un año menos de estudio.
+🔹 El contraste se ve en los casos emblemáticos: en las zonas de oro informal (Madre de Dios, Pataz, La Rinconada) la pobreza es igual que en zonas parecidas, pero hay 10 puntos menos de seguro de salud y 11 menos de empleo formal. Donde operan Las Bambas, Antamina o Cuajone no aparece ni daño ni beneficio claro en los hogares.
 
 Para quienes trabajamos en relaciones comunitarias, la lección es mirar el territorio, no la etiqueta.
 
