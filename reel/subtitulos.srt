@@ -11,11 +11,11 @@ formal trae desarrollo y que
 la informal solo deja daño.
 
 4
-00:00:06,260 --> 00:00:07,900
+00:00:06,340 --> 00:00:07,900
 Quise comprobarlo con datos,
 
 5
-00:00:07,900 --> 00:00:09,200
+00:00:07,900 --> 00:00:09,180
 sin forzar la respuesta.
 
 6
@@ -23,11 +23,11 @@ sin forzar la respuesta.
 Crucé la producción minera del
 
 7
-00:00:11,460 --> 00:00:13,040
+00:00:11,460 --> 00:00:13,126
 MINEM con más de veintidós
 
 8
-00:00:13,040 --> 00:00:14,560
+00:00:13,126 --> 00:00:14,560
 mil inscripciones del REINFO.
 
 9
@@ -35,43 +35,43 @@ mil inscripciones del REINFO.
 Doscientos treinta y cinco distritos
 
 10
-00:00:16,740 --> 00:00:18,460
+00:00:16,740 --> 00:00:18,440
 tienen solo minería informal,
 
 11
-00:00:18,460 --> 00:00:20,380
+00:00:18,440 --> 00:00:20,380
 cuarenta y uno solo formal,
 
 12
-00:00:20,380 --> 00:00:21,280
+00:00:20,380 --> 00:00:21,220
 y cuarenta y siete,
 
 13
-00:00:21,280 --> 00:00:22,060
+00:00:21,220 --> 00:00:22,060
 las dos.
 
 14
-00:00:22,740 --> 00:00:24,313
+00:00:22,509 --> 00:00:24,309
 Luego usé la ENAHO de
 
 15
-00:00:24,313 --> 00:00:26,054
+00:00:24,309 --> 00:00:26,041
 dos mil veintidós a dos
 
 16
-00:00:26,054 --> 00:00:27,360
+00:00:26,041 --> 00:00:27,340
 mil veinticuatro,
 
 17
-00:00:27,360 --> 00:00:28,540
+00:00:27,340 --> 00:00:28,540
 más de cien mil hogares.
 
 18
-00:00:29,100 --> 00:00:29,820
+00:00:29,080 --> 00:00:29,820
 A primera vista,
 
 19
-00:00:30,020 --> 00:00:31,660
+00:00:30,080 --> 00:00:31,660
 en los distritos informales hay
 
 20
@@ -83,19 +83,19 @@ nueve puntos menos de hogares
 con desagüe.
 
 22
-00:00:34,300 --> 00:00:36,180
+00:00:34,300 --> 00:00:36,200
 Pero al comparar zonas parecidas,
 
 23
-00:00:36,180 --> 00:00:37,560
+00:00:36,480 --> 00:00:37,560
 rural con rural y del
 
 24
-00:00:37,560 --> 00:00:38,600
+00:00:37,560 --> 00:00:38,620
 mismo nivel de pobreza,
 
 25
-00:00:38,960 --> 00:00:40,220
+00:00:39,000 --> 00:00:40,220
 la brecha baja a cuatro
 
 26
@@ -111,7 +111,7 @@ clara.
 ¿Y la minería formal?
 
 29
-00:00:43,700 --> 00:00:45,160
+00:00:43,680 --> 00:00:45,160
 Sus distritos eran menos pobres
 
 30
@@ -123,11 +123,11 @@ en dos mil dieciocho,
 pero hoy sus hogares no
 
 32
-00:00:47,420 --> 00:00:48,340
+00:00:47,420 --> 00:00:48,260
 tienen mejor educación,
 
 33
-00:00:48,700 --> 00:00:49,960
+00:00:48,260 --> 00:00:49,960
 salud ni vivienda que zonas
 
 34
@@ -135,15 +135,15 @@ salud ni vivienda que zonas
 parecidas.
 
 35
-00:00:50,962 --> 00:00:51,960
+00:00:50,962 --> 00:00:51,940
 Y el contraste se ve
 
 36
-00:00:51,960 --> 00:00:53,480
+00:00:51,940 --> 00:00:53,480
 en los casos emblemáticos.
 
 37
-00:00:54,160 --> 00:00:55,240
+00:00:54,060 --> 00:00:55,240
 En las zonas de oro
 
 38
@@ -151,7 +151,7 @@ En las zonas de oro
 informal,
 
 39
-00:00:56,240 --> 00:00:57,080
+00:00:56,160 --> 00:00:57,100
 como Madre de Dios,
 
 40
@@ -159,11 +159,11 @@ como Madre de Dios,
 Pataz o La Rinconada,
 
 41
-00:00:59,320 --> 00:01:00,500
+00:00:59,300 --> 00:01:00,500
 la pobreza es igual,
 
 42
-00:01:00,780 --> 00:01:01,880
+00:01:00,760 --> 00:01:01,880
 pero hay diez puntos menos
 
 43
@@ -171,11 +171,11 @@ pero hay diez puntos menos
 de seguro de salud y
 
 44
-00:01:03,380 --> 00:01:04,860
+00:01:03,380 --> 00:01:04,880
 once menos de empleo formal.
 
 45
-00:01:05,400 --> 00:01:06,740
+00:01:05,180 --> 00:01:06,740
 Donde operan Las Bambas,
 
 46
@@ -187,33 +187,93 @@ Antamina o Cuajone no aparece
 ni daño ni beneficio claro.
 
 48
-00:01:11,280 --> 00:01:13,080
-Los datos no confirman el
+00:01:11,179 --> 00:01:12,300
+Y si miramos el desarrollo
 
 49
-00:01:13,080 --> 00:01:13,740
-discurso fácil.
+00:01:12,300 --> 00:01:12,800
+humano,
 
 50
-00:01:14,220 --> 00:01:15,620
-Para relaciones comunitarias,
+00:01:12,800 --> 00:01:13,980
+no solo el ingreso,
 
 51
-00:01:16,000 --> 00:01:17,060
-la lección es mirar el
+00:01:14,540 --> 00:01:15,460
+el contraste crece.
 
 52
-00:01:17,060 --> 00:01:17,760
-territorio,
+00:01:15,840 --> 00:01:16,860
+Según el PNUD,
 
 53
-00:01:18,080 --> 00:01:18,720
-no la etiqueta.
+00:01:16,860 --> 00:01:18,200
+los distritos de oro informal
 
 54
-00:01:18,720 --> 00:01:20,511
-Todo el análisis está en
+00:01:18,200 --> 00:01:19,880
+tienen cinco puntos menos de
 
 55
-00:01:20,511 --> 00:01:21,299
+00:01:19,880 --> 00:01:21,800
+desarrollo humano que sus vecinos:
+
+56
+00:01:22,320 --> 00:01:23,760
+se vive un año y
+
+57
+00:01:23,760 --> 00:01:25,220
+medio menos y se estudia
+
+58
+00:01:25,220 --> 00:01:25,820
+un año menos.
+
+59
+00:01:26,420 --> 00:01:27,740
+Los de gran minería están
+
+60
+00:01:27,740 --> 00:01:28,040
+igual,
+
+61
+00:01:28,040 --> 00:01:29,560
+y los de minería formal,
+
+62
+00:01:29,560 --> 00:01:30,900
+siete puntos arriba.
+
+63
+00:01:31,820 --> 00:01:33,480
+Los datos no confirman el
+
+64
+00:01:33,480 --> 00:01:34,200
+discurso fácil.
+
+65
+00:01:34,640 --> 00:01:36,000
+Para relaciones comunitarias,
+
+66
+00:01:36,400 --> 00:01:37,480
+la lección es mirar el
+
+67
+00:01:37,480 --> 00:01:38,140
+territorio,
+
+68
+00:01:38,480 --> 00:01:39,140
+no la etiqueta.
+
+69
+00:01:39,620 --> 00:01:40,860
+Todo el análisis está en
+
+70
+00:01:40,860 --> 00:01:41,704
 mi GitHub.
