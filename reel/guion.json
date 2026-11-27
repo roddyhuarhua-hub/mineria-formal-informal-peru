@@ -38,11 +38,11 @@
       "dato": "pobreza_2018 mediana: solo formal 22, sin minería 35; diferencias ajustadas solo formal: ninguna clara salvo empleo minero"
     },
     {
-      "frase": "Las señales negativas aparecen donde conviven las dos, en zonas de oro como Madre de Dios o Pataz: menos agua y desagüe, y un año menos de estudio.",
-      "cifra": "-1 año",
-      "etiqueta": "de estudio donde conviven formal e informal",
+      "frase": "Y el contraste se ve en los casos emblemáticos. En las zonas de oro informal, como Madre de Dios, Pataz o La Rinconada, la pobreza es igual, pero hay diez puntos menos de seguro de salud y once menos de empleo formal. Donde operan Las Bambas, Antamina o Cuajone no aparece ni daño ni beneficio claro.",
+      "cifra": "-11 puntos",
+      "etiqueta": "de empleo formal en zonas de oro informal",
       "imagen": "recursos/escena_6.png",
-      "dato": "diferencias_ajustadas.csv formal + informal: años de estudio -1,0 (p < 0,05); agua -12,8 y desagüe -10,3 (no claras)"
+      "dato": "tablas/casos_emblematicos_sin_ciudades.csv (sin Lima, Callao, Cajamarca ciudad ni Puerto Maldonado): oro informal EsSalud -10,7*, seguro -9,9*, pobreza -0,1; gran minería sin diferencias claras"
     },
     {
       "frase": "Los datos no confirman el discurso fácil. Para relaciones comunitarias, la lección es mirar el territorio, no la etiqueta. Todo el análisis está en mi GitHub.",

@@ -114,48 +114,48 @@ for sc in (False, True):
     print("\nHogares/distritos ENAHO", "sin ciudades" if sc else "todos", G.groupby("caso").agg(hogares=("hogar", "size"), distritos=("ubigeo", "nunique")).to_dict())
 print(F.groupby("caso").agg(distritos=("distrito", "size"), poblacion=("poblacion_proy_2020", "sum")))
 
-# ---------- Figura ----------
+# ---------- Figura (sin las ciudades de Cajamarca y Puerto Maldonado) ----------
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
 TXT, TXT2, GRID = "#191919", "#666666", "#e6e6e6"
 COL = {"Gran minería": "#257de0", "Oro informal": "#f47230"}
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "axes.spines.top": False,
-                     "axes.spines.right": False, "axes.edgecolor": GRID, "xtick.color": TXT2, "ytick.color": TXT})
-V = ["secundaria_completa", "matriculado", "con_seguro", "essalud", "atendido_en_establecimiento",
-     "agua_red_publica", "desague_red_publica", "internet", "pobre"]
-CORTO = {"secundaria_completa": "Secundaria completa (25-64)", "matriculado": "Matrícula (12-16)",
-         "con_seguro": "Seguro de salud", "essalud": "EsSalud (empleo formal)",
-         "atendido_en_establecimiento": "Atención en establecimiento", "agua_red_publica": "Agua red pública",
-         "desague_red_publica": "Desagüe red pública", "internet": "Internet", "pobre": "Pobreza monetaria"}
-fig, axs = plt.subplots(1, 2, figsize=(13, 6.4), sharey=True)
-for ax, c in zip(axs, ["Gran minería", "Oro informal"]):
-    a = R2.set_index("variable").loc[V]; b = R.set_index("variable").loc[V]
-    ys = np.arange(len(V))[::-1]
-    ax.axvline(0, color="#999999", lw=1)
-    ax.scatter(b[f"dif_zona_{c}"], ys, s=55, facecolor="white", edgecolor=TXT2, lw=1.3, zorder=3)
-    sig = a[f"p_zona_{c}"] < 0.05
-    ax.scatter(a[f"dif_zona_{c}"], ys, s=75, color=COL[c], alpha=np.where(sig, 1, 0.4), edgecolor="white", lw=1.2, zorder=4)
-    for y, d_, s_ in zip(ys, a[f"dif_zona_{c}"], sig):
-        ax.text(d_, y + 0.3, (f"{d_:+.0f}" if round(d_) != 0 else "0") + (" *" if s_ else ""), ha="center", fontsize=9.5,
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 12, "axes.spines.top": False,
+                     "axes.spines.right": False, "axes.spines.left": False, "axes.edgecolor": GRID,
+                     "xtick.color": TXT2, "ytick.color": TXT, "ytick.major.size": 0})
+V = ["con_seguro", "essalud", "atendido_en_establecimiento", "secundaria_completa",
+     "agua_red_publica", "desague_red_publica", "pobre"]
+CORTO = {"secundaria_completa": "Secundaria completa\n(25-64 años)", "con_seguro": "Seguro de salud",
+         "essalud": "EsSalud\n(empleo formal)", "atendido_en_establecimiento": "Atención en\nestablecimiento de salud",
+         "agua_red_publica": "Agua por\nred pública", "desague_red_publica": "Desagüe por\nred pública",
+         "pobre": "Pobreza monetaria"}
+a = R2.set_index("variable").loc[V]
+fig, ax = plt.subplots(figsize=(12, 8))
+ys = np.arange(len(V))[::-1] * 1.0
+for off, c in [(0.19, "Gran minería"), (-0.19, "Oro informal")]:
+    d = a[f"dif_zona_{c}"]; sig = a[f"p_zona_{c}"] < 0.05
+    for y, v, s_ in zip(ys + off, d, sig):
+        ax.barh(y, v, height=0.34, color=COL[c], alpha=1 if s_ else 0.35)
+    for y, v, s_ in zip(ys + off, d, sig):
+        ax.text(v + (0.3 if v >= 0 else -0.3), y, f"{v:+.0f}".replace("+0", "0").replace("-0", "0") + (" *" if s_ else ""),
+                va="center", ha="left" if v >= 0 else "right", fontsize=12,
                 color=TXT if s_ else TXT2, fontweight="bold" if s_ else "normal")
-    ax.set_yticks(ys, [CORTO[v] for v in V]); ax.set_xlim(-20, 12); ax.set_ylim(-0.6, len(V) - 0.1)
-    ax.grid(axis="x", color=GRID); ax.set_axisbelow(True)
-    ax.set_xlabel("puntos porcentuales vs. distritos sin minería parecidos", color=TXT2)
-    n = {"Gran minería": "9 distritos sede de grandes minas (597 hogares)", "Oro informal": "20 distritos de oro informal (1 030 hogares)"}[c]
-    ax.set_title(f"{c}\n", loc="left", fontsize=13, fontweight="bold", color=TXT)
-    ax.text(0, 1.01, n, transform=ax.transAxes, fontsize=9.5, color=TXT2)
-fig.suptitle("Gran minería vs. oro informal: el contraste está en la formalidad, no en la plata",
-             x=0.01, ha="left", y=0.995, fontsize=15, fontweight="bold")
-fig.text(0.01, 0.925, "Sin Lima ni Callao. Gran minería: Las Bambas, Constancia, Cuajone-Quellaveco, Toquepala, Yanacocha (La Encañada), "
-         "Cerro Corona, Antamina, Antapaccay, Cerro Verde.\nOro informal: Madre de Dios, Pataz y Sandia-Carabaya-Ananea (Puno). "
-         "Zonas parecidas = misma área urbano/rural, región natural y año. * = diferencia clara (p < 0,05).",
-         fontsize=9.2, color=TXT2, va="top")
-fig.legend([Line2D([], [], marker="o", ls="", ms=8, mfc="#555555", mec="white"),
-            Line2D([], [], marker="o", ls="", ms=8, mfc="white", mec=TXT2, mew=1.3)],
-           ["Sin las capitales (Cajamarca, Puerto Maldonado)", "Incluyendo esas dos ciudades"],
-           loc="lower right", ncol=2, frameon=False, fontsize=9.5)
-fig.subplots_adjust(top=0.78, bottom=0.16, left=0.2, right=0.98, wspace=0.08)
-fig.text(0.01, 0.01, "Fuente: INEI, ENAHO 2022-2024; MINEM; INGEMMET (REINFO).", fontsize=8, color=TXT2)
+ax.axvline(0, color="#888888", lw=1.2)
+ax.set_yticks(ys, [CORTO[v] for v in V]); ax.set_xlim(-17, 8)
+ax.grid(axis="x", color=GRID); ax.set_axisbelow(True)
+ax.set_xlabel("puntos porcentuales frente a distritos sin minería parecidos", color=TXT2)
+fig.suptitle("Gran minería vs. oro informal: la diferencia está en el Estado, no en la plata",
+             x=0.01, ha="left", y=0.985, fontsize=16, fontweight="bold")
+fig.text(0.01, 0.935, "En las zonas de oro informal la pobreza es igual, pero hay menos seguro de salud, menos empleo formal y menos\n"
+         "atención médica. En los distritos de gran minería no aparece ni un daño ni un beneficio claro. Sin Lima, Callao ni las\n"
+         "ciudades de Cajamarca y Puerto Maldonado. Barras sólidas y * = diferencia estadísticamente clara; tenues = no concluyente.",
+         fontsize=10.5, color=TXT2, va="top")
+ax.legend(handles=[Patch(color=COL["Gran minería"], label="Gran minería: 9 distritos sede (597 hogares)"),
+                   Patch(color=COL["Oro informal"], label="Oro informal: 20 distritos (1 030 hogares)")],
+          loc="lower right", frameon=False, fontsize=11)
+fig.subplots_adjust(top=0.80, bottom=0.12, left=0.2, right=0.97)
+fig.text(0.01, 0.015, "Gran minería: Las Bambas, Constancia, Cuajone-Quellaveco, Toquepala, Yanacocha (La Encañada), Cerro Corona, "
+         "Antamina, Antapaccay, Cerro Verde.\nOro informal: Madre de Dios, Pataz y Sandia-Carabaya-Ananea (Puno). "
+         "Fuente: INEI, ENAHO 2022-2024; MINEM; INGEMMET (REINFO).", fontsize=8.5, color=TXT2)
 fig.savefig(RAIZ / "figuras" / "06_casos_emblematicos.png", dpi=200); plt.close(fig)

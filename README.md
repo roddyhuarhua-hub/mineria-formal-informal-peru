@@ -35,7 +35,9 @@ Comparación sin Lima Metropolitana ni Callao ([`06_casos_emblematicos.py`](scri
 **Gran minería** = distritos sede de Las Bambas (Challhuahuacho), Constancia (Velille, Chumbivilcas),
 Cuajone y Quellaveco (Torata), Toquepala (Ilabaya), Yanacocha (Cajamarca, La Encañada), Cerro Corona (Hualgayoc),
 Antamina (San Marcos), Antapaccay (Espinar) y Cerro Verde (Yarabamba). **Oro informal** = distritos con 10 o más
-REINFO en Madre de Dios, Pataz y Sandia-Carabaya-Ananea (Puno).
+REINFO en Madre de Dios, Pataz y Sandia-Carabaya-Ananea (Puno). Se retiran las ciudades de Cajamarca y Puerto
+Maldonado, que pesan mucho en la muestra y no son zonas mineras como las demás (el resultado con ellas está en
+[`tablas/casos_emblematicos.csv`](tablas/casos_emblematicos.csv)).
 
 ![Casos](figuras/06_casos_emblematicos.png)
 

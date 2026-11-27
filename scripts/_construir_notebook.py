@@ -71,7 +71,7 @@ Comparo los distritos **sede** de las grandes minas (Las Bambas, Constancia, Cua
 Yanacocha, Cerro Corona, Antamina, Antapaccay, Cerro Verde) con los distritos de **oro informal** de Madre de Dios,
 Pataz y Sandia-Carabaya-Ananea, frente a distritos sin minería del resto del país. Se excluyen Lima Metropolitana
 y Callao. Como Cajamarca y Puerto Maldonado son ciudades grandes que pesan mucho en la muestra, también se muestra
-el resultado sin ellas.
+el resultado sin ellas (es la versión principal del gráfico).
 
 En la ENAHO hay pocos hogares por distrito (Velille tiene 6), así que la ficha por distrito usa el Mapa de Pobreza
 2018, que cubre todos.""")

@@ -103,20 +103,28 @@ for x, val in enumerate(med):
 ax.set_yticks([]); ax.set_ylim(0, 45)
 guardar(fig, 5)
 
-# 6: formal + informal, diferencias ajustadas
-IND6 = [("agua_red_publica", "Agua", "pts"), ("desague_red_publica", "Desagüe", "pts"),
-        ("con_seguro", "Seguro de salud", "pts"), ("anios_educacion", "Años de estudio", "años")]
-b = B[(B.grupo == "Formal + informal") & (B.ajuste == "zona y pobreza")].set_index("variable")
-fig, ax = lienzo("Donde conviven formal e informal")
-for y, (var, et, u) in enumerate(IND6[::-1]):
-    r = b.loc[var]; k = 10 if var == "anios_educacion" else 1   # años x10 para verse en la misma escala
-    ax.barh(y, r.diferencia * k, color=COLOR["Formal + informal"], height=0.55,
-            alpha=1 if r.p_valor < 0.05 else 0.45)
-    txt = f"{r.diferencia:+.1f} {u}".replace(".", ",") + (" *" if r.p_valor < 0.05 else "")
-    ax.text(r.diferencia * k - 0.5, y, txt, ha="right", va="center", fontsize=22, color=TINTA)
-ax.set_yticks(range(len(IND6)), [e for _, e, _ in IND6[::-1]])
-ax.axvline(0, color="#999999", lw=1.5); ax.set_xlim(-24, 2); ax.set_xticks([])
-ax.text(0, -0.13, "Frente a zonas parecidas sin minería.\n* = diferencia clara. Barras tenues: no concluyente",
-        transform=ax.transAxes, fontsize=18, color=TINTA2, va="top")
-guardar(fig, 6, rect=(0.03, 0.08, 0.97, 0.86))
+# 6: casos emblemáticos, sin Lima ni las ciudades de Cajamarca y Puerto Maldonado
+from matplotlib.patches import Patch
+C6 = pd.read_csv(T / "casos_emblematicos_sin_ciudades.csv").set_index("variable")
+IND6 = [("con_seguro", "Seguro\nde salud"), ("essalud", "Empleo\nformal"),
+        ("atendido_en_establecimiento", "Atención\nmédica"), ("pobre", "Pobreza")]
+fig, ax = lienzo("Frente a zonas parecidas (puntos)")
+xs = np.arange(len(IND6))
+for off, c, col in [(-0.2, "Gran minería", COLOR["Solo formal"]), (0.2, "Oro informal", COLOR["Solo informal"])]:
+    for x, (v_, _) in zip(xs, IND6):
+        d, sig = C6.loc[v_, f"dif_zona_{c}"], C6.loc[v_, f"p_zona_{c}"] < 0.05
+        ax.bar(x + off, d, width=0.38, color=col, alpha=1 if sig else 0.35)
+        ax.text(x + off, min(d, 0) - 0.4, (f"{d:+.0f}" if round(d) else "0") + ("*" if sig else ""),
+                ha="center", va="top", fontsize=22, fontweight="bold" if sig else "normal",
+                color=TINTA if sig else TINTA2)
+ax.axhline(0, color="#888888", lw=1.5)
+ax.set_xticks(xs, [e for _, e in IND6], fontsize=20); ax.tick_params(axis="x", pad=8)
+ax.xaxis.set_ticks_position("top"); ax.set_yticks([]); ax.set_ylim(-14.5, 0.5)
+for sp in ax.spines.values(): sp.set_visible(False)
+ax.legend(handles=[Patch(color=COLOR["Solo formal"], label="Gran minería"),
+                   Patch(color=COLOR["Solo informal"], label="Oro informal")],
+          loc="lower right", frameon=False, fontsize=22)
+fig.text(0.05, 0.03, "* = diferencia clara. Sin Lima, Cajamarca ciudad ni Puerto Maldonado.", fontsize=16, color=TINTA2)
+fig.subplots_adjust(top=0.72, bottom=0.1, left=0.04, right=0.98)
+fig.savefig(SAL / "escena_6.png", dpi=100, facecolor="white"); plt.close(fig)
 print("ok")
