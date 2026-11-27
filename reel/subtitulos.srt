@@ -1,0 +1,195 @@
+1
+00:00:00,350 --> 00:00:01,740
+Se dice que la minería
+
+2
+00:00:01,740 --> 00:00:03,320
+formal trae desarrollo y que
+
+3
+00:00:03,320 --> 00:00:04,580
+la informal solo deja daño.
+
+4
+00:00:04,820 --> 00:00:06,420
+Quise comprobarlo con datos,
+
+5
+00:00:06,420 --> 00:00:07,840
+sin forzar la respuesta.
+
+6
+00:00:08,420 --> 00:00:09,980
+Crucé la producción minera del
+
+7
+00:00:09,980 --> 00:00:11,431
+MINEM con más de veintidós
+
+8
+00:00:11,431 --> 00:00:12,960
+mil inscripciones del REINFO.
+
+9
+00:00:12,960 --> 00:00:14,880
+Doscientos treinta y cinco distritos
+
+10
+00:00:14,880 --> 00:00:16,820
+tienen solo minería informal,
+
+11
+00:00:16,820 --> 00:00:18,600
+cuarenta y uno solo formal,
+
+12
+00:00:18,600 --> 00:00:20,180
+y cuarenta y siete,
+
+13
+00:00:20,180 --> 00:00:20,660
+las dos.
+
+14
+00:00:20,960 --> 00:00:23,420
+Luego usé la ENAHO de
+
+15
+00:00:23,420 --> 00:00:24,702
+dos mil veintidós a dos
+
+16
+00:00:24,702 --> 00:00:25,700
+mil veinticuatro,
+
+17
+00:00:25,700 --> 00:00:26,840
+más de cien mil hogares.
+
+18
+00:00:27,180 --> 00:00:27,880
+A primera vista,
+
+19
+00:00:27,880 --> 00:00:30,000
+en los distritos informales hay
+
+20
+00:00:30,000 --> 00:00:31,420
+nueve puntos menos de hogares
+
+21
+00:00:31,420 --> 00:00:32,280
+con desagüe.
+
+22
+00:00:32,620 --> 00:00:34,900
+Pero al comparar zonas parecidas,
+
+23
+00:00:35,200 --> 00:00:36,520
+rural con rural y del
+
+24
+00:00:36,520 --> 00:00:37,720
+mismo nivel de pobreza,
+
+25
+00:00:38,080 --> 00:00:39,420
+la brecha baja a cuatro
+
+26
+00:00:39,420 --> 00:00:40,580
+puntos y deja de ser
+
+27
+00:00:40,580 --> 00:00:40,940
+clara.
+
+28
+00:00:41,440 --> 00:00:42,480
+¿Y la minería formal?
+
+29
+00:00:42,960 --> 00:00:44,620
+Sus distritos eran menos pobres
+
+30
+00:00:44,620 --> 00:00:46,200
+en dos mil dieciocho,
+
+31
+00:00:46,200 --> 00:00:47,480
+pero hoy sus hogares no
+
+32
+00:00:47,480 --> 00:00:48,520
+tienen mejor educación,
+
+33
+00:00:48,920 --> 00:00:50,400
+salud ni vivienda que zonas
+
+34
+00:00:50,400 --> 00:00:50,960
+parecidas.
+
+35
+00:00:51,520 --> 00:00:53,500
+Las señales negativas aparecen donde
+
+36
+00:00:53,500 --> 00:00:54,320
+conviven las dos,
+
+37
+00:00:54,320 --> 00:00:55,920
+en zonas de oro como
+
+38
+00:00:55,920 --> 00:00:57,400
+Madre de Dios o Pataz:
+
+39
+00:00:57,780 --> 00:00:58,860
+menos agua y desagüe,
+
+40
+00:00:58,860 --> 00:00:59,940
+y un año menos de
+
+41
+00:00:59,940 --> 00:01:00,280
+estudio.
+
+42
+00:01:01,000 --> 00:01:02,540
+Los datos no confirman el
+
+43
+00:01:02,540 --> 00:01:03,380
+discurso fácil.
+
+44
+00:01:04,000 --> 00:01:05,280
+Para relaciones comunitarias,
+
+45
+00:01:05,520 --> 00:01:06,480
+la lección es mirar el
+
+46
+00:01:06,480 --> 00:01:07,360
+territorio,
+
+47
+00:01:07,560 --> 00:01:08,220
+no la etiqueta.
+
+48
+00:01:09,100 --> 00:01:10,280
+Todo el análisis está en
+
+49
+00:01:10,280 --> 00:01:10,760
+mi GitHub.
