@@ -1,0 +1,50 @@
+comparacion,grupo,variable,indicador,distritos,promedio,dif_mismo_departamento,ic_inf,ic_sup,p_valor
+grupos,Sin minería,conflicto_minero,Tuvo un conflicto minero (% de distritos),881,2.8377,,,,
+grupos,Solo formal,conflicto_minero,Tuvo un conflicto minero (% de distritos),40,60.0,57.037,41.8314,72.2426,0.0
+grupos,Solo informal,conflicto_minero,Tuvo un conflicto minero (% de distritos),232,19.3966,16.4964,10.9349,22.058,0.0
+grupos,Formal + informal,conflicto_minero,Tuvo un conflicto minero (% de distritos),47,53.1915,52.1805,37.9999,66.3611,0.0
+grupos,Sin minería,anios_conflicto_minero,Años con conflicto minero activo,881,0.125,,,,
+grupos,Solo formal,anios_conflicto_minero,Años con conflicto minero activo,40,2.7604,2.6631,1.6595,3.6667,0.0
+grupos,Solo informal,anios_conflicto_minero,Años con conflicto minero activo,232,0.6609,0.5669,0.289,0.8448,0.0001
+grupos,Formal + informal,anios_conflicto_minero,Años con conflicto minero activo,47,2.1223,2.1465,1.283,3.0099,0.0
+grupos,Sin minería,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),881,3.5187,,,,
+grupos,Solo formal,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),40,55.0,44.5153,29.0873,59.9433,0.0
+grupos,Solo informal,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),232,31.0345,27.7108,21.4358,33.9858,0.0
+grupos,Formal + informal,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),47,46.8085,44.6009,30.4927,58.7091,0.0
+grupos,Sin minería,pasivos,Pasivos ambientales mineros (número),881,0.4677,,,,
+grupos,Solo formal,pasivos,Pasivos ambientales mineros (número),40,15.95,14.9911,7.7153,22.267,0.0001
+grupos,Solo informal,pasivos,Pasivos ambientales mineros (número),232,6.4526,8.5033,4.4287,12.5779,0.0
+grupos,Formal + informal,pasivos,Pasivos ambientales mineros (número),47,36.2553,39.4527,3.0104,75.8951,0.0338
+grupos,Sin minería,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),881,11.5778,,,,
+grupos,Solo formal,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),40,87.5,74.1434,63.0207,85.2661,0.0
+grupos,Solo informal,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),232,61.6379,47.826,40.7735,54.8786,0.0
+grupos,Formal + informal,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),47,82.9787,68.2688,57.5569,78.9808,0.0
+grupos,Sin minería,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,881,1.2219,,,,
+grupos,Solo formal,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,40,18.5304,15.7308,7.7353,23.7263,0.0001
+grupos,Solo informal,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,232,6.4169,4.5951,2.9294,6.2607,0.0
+grupos,Formal + informal,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,47,9.656,8.4028,5.4239,11.3817,0.0
+grupos,Sin minería,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",16,7.3984,,,,
+grupos,Solo formal,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",8,7.2158,0.714,-23.3981,24.8261,0.9537
+grupos,Solo informal,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",14,5.685,-5.8698,-31.2411,19.5015,0.6502
+grupos,Formal + informal,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",8,15.2227,6.5864,-18.646,31.8187,0.6089
+casos,Sin minería,conflicto_minero,Tuvo un conflicto minero (% de distritos),881,2.8377,,,,
+casos,Gran minería,conflicto_minero,Tuvo un conflicto minero (% de distritos),9,88.8889,84.7923,64.1355,105.4492,0.0
+casos,Oro informal,conflicto_minero,Tuvo un conflicto minero (% de distritos),29,24.1379,17.8257,1.3062,34.3452,0.0344
+casos,Sin minería,anios_conflicto_minero,Años con conflicto minero activo,881,0.125,,,,
+casos,Gran minería,anios_conflicto_minero,Años con conflicto minero activo,9,6.1481,5.9767,3.6766,8.2767,0.0
+casos,Oro informal,anios_conflicto_minero,Años con conflicto minero activo,29,0.5259,0.2171,-0.3605,0.7948,0.4613
+casos,Sin minería,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),881,3.5187,,,,
+casos,Gran minería,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),9,66.6667,59.3903,27.0085,91.7721,0.0003
+casos,Oro informal,con_pasivos,Tiene pasivos ambientales mineros (% de distritos),29,13.7931,11.3795,-2.0438,24.8029,0.0966
+casos,Sin minería,pasivos,Pasivos ambientales mineros (número),881,0.4677,,,,
+casos,Gran minería,pasivos,Pasivos ambientales mineros (número),9,93.3333,94.5777,-58.8089,247.9642,0.2269
+casos,Oro informal,pasivos,Pasivos ambientales mineros (número),29,1.4483,0.3119,-2.6863,3.3101,0.8384
+casos,Sin minería,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),881,11.5778,,,,
+casos,Gran minería,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),9,100.0,84.2339,74.6969,93.7709,0.0
+casos,Oro informal,con_denuncia_minera,Tuvo una denuncia ambiental contra la minería (% de distritos),29,55.1724,39.0212,19.3943,58.6482,0.0001
+casos,Sin minería,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,881,1.2219,,,,
+casos,Gran minería,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,9,13.3964,8.6328,4.1847,13.081,0.0001
+casos,Oro informal,denuncias_mineras_x10mil,Denuncias ambientales contra la minería por 10 000 habitantes,29,6.3446,5.4287,0.9449,9.9125,0.0176
+casos,Sin minería,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",16,7.3984,,,,
+casos,Gran minería,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",7,8.1779,-4.6641,-45.0071,35.6789,0.8207
+casos,Oro informal,agua_excede_metal,"Muestras de río que superan el ECA de riego en algún metal (%, distritos monitoreados)",1,0.0,0.0,-0.0,0.0,0.4529

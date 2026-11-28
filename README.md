@@ -76,6 +76,41 @@ comparo cada grupo con los distritos sin minería **del mismo departamento**, po
   esperanza de vida), útil para comparar, no un censo. Tablas: [`idh_por_grupo.csv`](tablas/idh_por_grupo.csv),
   [`idh_cambio_2017_2024.csv`](tablas/idh_cambio_2017_2024.csv), [`idh_casos_ficha_2024.csv`](tablas/idh_casos_ficha_2024.csv).
 
+## Impactos laborales, sociales y ambientales
+
+Además de lo que viven los hogares, miro lo que pasa con el trabajo y en el territorio (sin Lima ni Callao).
+
+**Derechos laborales** ([`10_derechos_laborales.py`](scripts/10_derechos_laborales.py), ENAHO 2022-2024, módulo de empleo):
+
+![Derechos laborales](figuras/09_derechos_laborales.png)
+
+- En las zonas de **oro informal**, el 91 % de los mineros no aporta a una pensión y el 96 % tiene empleo informal.
+  En los distritos de **gran minería**, sin pensión está el 7 %. Es la brecha más grande de todo el estudio.
+- Entre todos los ocupados de las zonas de oro informal: +19 puntos de asalariados sin contrato, +14 sin pensión y
+  +10 con jornadas de más de 48 horas, frente a zonas parecidas sin minería.
+- Hay menos adolescentes de 14 a 17 años trabajando en las zonas de oro informal (−12). Puede ser real o que la ENAHO
+  no llegue a los campamentos donde trabajan; no lo puedo distinguir.
+- El empleo informal usa la variable oficial del INEI (75,7 % en 2022 y 73,9 % en 2023, igual que la cifra publicada),
+  que no existe en el módulo de 2024.
+
+**Conflictos, pasivos y denuncias** ([`09_impactos_territorio.py`](scripts/09_impactos_territorio.py)):
+
+![Territorio](figuras/10_impactos_territorio.png)
+
+- El 89 % de los distritos sede de gran minería tuvo un conflicto minero registrado por la Defensoría (2015-2026),
+  en promedio 6 años con el conflicto activo; todos tuvieron denuncias ambientales contra la minería (SINADA).
+- En el oro informal: 24 % con conflicto y 55 % con denuncias. Menos registro no prueba menos daño: sin una empresa
+  formal ni un Estado presente, hay menos a quién reclamar.
+- Los pasivos ambientales mineros (relaves y labores abandonadas) se concentran donde hubo minería formal antigua.
+
+**Contaminación de ríos** ([`09a_agua_y_denuncias.py`](scripts/09a_agua_y_denuncias.py)): de 2 259 muestras de
+ríos y lagunas tomadas por el OEFA (2013-2023), el 15 % supera el estándar de calidad para riego (ECA, categoría 3)
+en algún metal: sobre todo cadmio, cobre, zinc, plomo y arsénico. Pero el OEFA monitorea donde hay operaciones
+o denuncias, cubre solo 70 distritos y casi nada las zonas de oro informal (un solo distrito). Con esos datos no se
+puede comparar con rigor entre grupos; el resultado honesto es que **donde está el oro informal, el Estado casi no
+mide el agua**. Tablas: [`impactos_territorio.csv`](tablas/impactos_territorio.csv),
+[`derechos_laborales.csv`](tablas/derechos_laborales.csv).
+
 ## Los datos
 
 | Dato | Fuente | Fecha |

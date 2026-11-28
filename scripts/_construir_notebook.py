@@ -96,7 +96,20 @@ md("""**Lectura:** los distritos de oro informal tienen un IDH 5 puntos menor qu
 (1,5 años menos de esperanza de vida, 1 año menos de educación, S/ 118 menos al mes). Los distritos sede de gran
 minería tienen un IDH igual a sus vecinos; los de solo minería formal, 7 puntos mayor. El IDH distrital del PNUD es
 una estimación modelada, útil para comparar.""")
-md("""## 8. Lo que dicen los datos
+md("""## 8. Impactos laborales, sociales y ambientales
+
+Derechos laborales con la ENAHO (pensión, contrato, informalidad, jornadas, trabajo adolescente), conflictos de la
+Defensoría, pasivos ambientales y denuncias SINADA del OEFA, y la calidad del agua de ríos monitoreada por el OEFA.""")
+code("""%run scripts/10_derechos_laborales.py
+%run scripts/09a_agua_y_denuncias.py
+%run scripts/09_impactos_territorio.py
+%run scripts/11_graficos_impactos.py
+display(Image("figuras/09_derechos_laborales.png", width=900))
+display(Image("figuras/10_impactos_territorio.png", width=900))""")
+md("""**Lectura:** en las zonas de oro informal, 9 de cada 10 mineros no tienen pensión (en gran minería, menos de 1 de
+cada 10). La gran minería concentra conflictos y denuncias registrados; el oro informal, menos registro, que no es
+lo mismo que menos daño. El monitoreo de agua del OEFA casi no cubre las zonas de oro informal.""")
+md("""## 9. Lo que dicen los datos
 
 1. **Las brechas simples engañan.** Sin ajustar, los distritos con minería informal tienen 9 puntos menos de desagüe
    y 8 puntos menos de secundaria completa que los distritos sin minería. Pero casi toda esa diferencia se explica
@@ -111,8 +124,10 @@ md("""## 8. Lo que dicen los datos
    en un establecimiento de salud (-1,6 a -2,5 puntos; estadísticamente claro en 3 de las 5 pruebas).
 5. **El desarrollo humano marca el contraste más claro**: el oro informal queda 5 puntos de IDH por debajo de sus
    vecinos; la gran minería, igual; la minería formal sola, por encima.
+6. **El trabajo es donde más se nota el oro informal**: 9 de cada 10 mineros sin pensión, frente a menos de 1 de cada
+   10 en la gran minería. La gran minería, en cambio, concentra los conflictos y denuncias registrados.
 
-## 9. Límites
+## 10. Límites
 
 * Es una **asociación, no una causa**. No sé cómo eran estos distritos antes de la minería.
 * El REINFO mide formalización en trámite, no la minería ilegal. Las capas de ilegalidad disponibles (OEFA) no cubren
