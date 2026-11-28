@@ -37,7 +37,7 @@ Súbelo como **Short** (vertical y de menos de 3 minutos, así que YouTube lo de
 
 ---
 
-## 2. Web personal
+## 2. Web personal (publicada el 27-nov-2026; Short: https://youtube.com/shorts/UaQJ31V4BuE)
 
 Ya está preparada en la rama `mineria-formal-informal` del repo de tu web: tarjeta del proyecto (arriba de todo, en español e inglés) y el reel en "Videos y demo". Solo falta el ID del video de YouTube. Cuando me pases el link, lo pongo y la publicamos.
 

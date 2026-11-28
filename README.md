@@ -4,7 +4,7 @@
 
 ![Mapa](figuras/01_mapa_grupos.png)
 
-**Video (74 s, voz generada con IA a partir de mi voz):** [`reel/reel.mp4`](reel/reel.mp4)
+**Video (casi 2 minutos, voz generada con IA a partir de mi voz):** [YouTube](https://youtube.com/shorts/UaQJ31V4BuE) · [`reel/reel.mp4`](reel/reel.mp4)
 
 ## La pregunta
 
