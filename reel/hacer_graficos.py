@@ -35,10 +35,10 @@ def guardar(fig, n, rect=(0.03, 0.03, 0.97, 0.86)):
 def nombre(g):
     return {"Formal + informal": "Ambas"}.get(g, g)
 
-# 1 y 8: mapa
+# 1 y 9: mapa
 geo = gpd.read_file(BASE / "insumos" / "limites" / "distritos.geojson").rename(columns={"IDDIST": "ubigeo"})
 g = geo.merge(dist[["ubigeo", "grupo"]], on="ubigeo", how="left").fillna({"grupo": "Sin minería"})
-for n in (1, 8):
+for n in (1, 9):
     fig, ax = plt.subplots(figsize=(10, 7.6), dpi=100)
     fondo = {"Sin minería": "#eeeeee", "Presencia menor": "#cfcfcf"}
     for k in ["Sin minería", "Presencia menor", "Solo informal", "Solo formal", "Formal + informal"]:
@@ -147,4 +147,20 @@ fig.text(0.05, 0.84, "Puntos frente a distritos sin minería del mismo departame
 fig.text(0.05, 0.03, "* = diferencia clara. IDH × 100. Sin Lima ni Callao.", fontsize=16, color=TINTA2)
 fig.subplots_adjust(top=0.78, bottom=0.1, left=0.3, right=0.97)
 fig.savefig(SAL / "escena_7.png", dpi=100, facecolor="white"); plt.close(fig)
+
+# 8: derechos laborales, mineros sin pensión
+L = pd.read_csv(T / "derechos_laborales.csv")
+L = L[(L.comparacion == "casos") & (L.variable == "minero_sin_pension")].set_index("grupo")
+F8 = [("Sin minería", "Sin minería", "#8a8a8a"), ("Gran minería", "Gran minería", COLOR["Solo formal"]),
+      ("Oro informal", "Oro informal", COLOR["Solo informal"])]
+fig, ax = lienzo("Mineros sin pensión (AFP u ONP)")
+for x, (k, et, col) in enumerate(F8):
+    v = L.loc[k, "promedio"]
+    ax.bar(x, v, width=0.6, color=col)
+    ax.text(x, v + 2, f"{v:.0f} %", ha="center", fontsize=34, fontweight="bold", color=TINTA)
+ax.set_xticks(range(3), [et for _, et, _ in F8], fontsize=24); ax.set_yticks([]); ax.set_ylim(0, 105)
+for sp in ax.spines.values(): sp.set_visible(False)
+fig.text(0.05, 0.84, "Ocupados en minería, ENAHO 2022-2024", fontsize=19, color=TINTA2)
+fig.subplots_adjust(top=0.78, bottom=0.1, left=0.04, right=0.96)
+fig.savefig(SAL / "escena_8.png", dpi=100, facecolor="white"); plt.close(fig)
 print("ok")

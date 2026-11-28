@@ -52,10 +52,17 @@
       "dato": "tablas/idh_por_grupo.csv 2024, mismo departamento: oro informal IDH -0,053*, esperanza de vida -1,45*, educación -0,97*; gran minería -0,002; solo formal +0,068*"
     },
     {
+      "frase": "Y en el trabajo la diferencia es enorme. En las zonas de oro informal, nueve de cada diez mineros no aportan a una pensión. En los distritos de gran minería, menos de uno de cada diez.",
+      "cifra": "91 %",
+      "etiqueta": "de mineros sin pensión en zonas de oro informal",
+      "imagen": "recursos/escena_8.png",
+      "dato": "tablas/derechos_laborales.csv casos, minero_sin_pension: oro informal 90,8; gran minería 7,2; sin minería 27,7"
+    },
+    {
       "frase": "Los datos no confirman el discurso fácil. Para relaciones comunitarias, la lección es mirar el territorio, no la etiqueta. Todo el análisis está en mi GitHub.",
       "cifra": "GitHub",
       "etiqueta": "notebook, datos y cuadros abiertos",
-      "imagen": "recursos/escena_8.png",
+      "imagen": "recursos/escena_9.png",
       "dato": "README"
     }
   ]
