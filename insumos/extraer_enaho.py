@@ -21,7 +21,7 @@ MODULOS = {
     "02": ("personas200", r"^(p20[3-8].*)$"),
     "03": ("educacion300", r"^(p20[78].*|p300a|p301[abcd]?|p302.*|p303|p304a|p306|p307|p308a)$"),
     "04": ("salud400", r"^(p20[78].*|p401.*|p402.*|p403.*|p419.*)$"),
-    "05": ("empleo500", r"^(p20[78].*|ocu500|p501|p506r4|p507|p510.*|p513t|i524a1|d529t|i530a|i538a1|d544t)$"),
+    "05": ("empleo500", r"^(p20[78].*|ocu500|ocupinf|emplpsec|p501|p506r4|p507|p510.*|p511a|p512a|p512b|p513t|p558a.*|i524a1|d529t|i530a|i538a1|d544t)$"),
     "34": ("sumaria", r"^(mieperho|totmieho|percepho|gashog2d|inghog2d|linea|linpe|pobreza|ld|estrsocial)$"),
 }
 
