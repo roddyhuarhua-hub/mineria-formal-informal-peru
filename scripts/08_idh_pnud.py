@@ -83,46 +83,38 @@ print(CAM.round(3).to_string(index=False))
 print(F.round(3).to_string(index=False))
 
 # ---------- Figura ----------
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-TXT, TXT2, GRID = "#191919", "#666666", "#e6e6e6"
-COL = {"Solo formal": "#257de0", "Solo informal": "#f47230", "Formal + informal": "#00b894",
-       "Gran minería": "#257de0", "Oro informal": "#f47230", "Sin minería": "#8a8a8a"}
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "axes.spines.top": False,
-                     "axes.spines.right": False, "axes.spines.left": False, "axes.edgecolor": GRID,
-                     "xtick.color": TXT2, "ytick.color": TXT, "ytick.major.size": 0})
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _estilo import plt, TXT, TXT2, GRID, CERO, COLOR, num, coma, titulos, fuente, margenes, valor_y_ic
 FIL = [("grupos", "Solo formal", "Solo formal (41 distritos)"), ("grupos", "Solo informal", "Solo informal (235)"),
        ("grupos", "Formal + informal", "Formal + informal (47)"),
-       ("casos", "Gran minería", "Gran minería: 9 sedes"), ("casos", "Oro informal", "Oro informal: 29 distritos")]
+       ("casos", "Gran minería", "Gran minería (9 sedes)"), ("casos", "Oro informal", "Oro informal (29 distritos)")]
 r24 = R[R.anio == 2024]
-fig, axs = plt.subplots(1, 4, figsize=(15, 5.4), sharey=True)
+fig, axs = plt.subplots(1, 4, figsize=(16, 6.4), sharey=True)
 ys = np.array([5.6, 4.6, 3.6, 1.6, 0.6])
-for ax, (v, etq, k, xl) in zip(axs, [("idh", "IDH (puntos de 0 a 100)", 100, (-10, 10)),
-                                     ("esperanza_vida", "Esperanza de vida (años)", 1, (-3, 3)),
-                                     ("anios_educacion", "Años de educación", 1, (-2.5, 2.5)),
-                                     ("ingreso_pc", "Ingreso por persona (S/ al mes)", 1, (-250, 250))]):
-    ax.axvline(0, color="#999999", lw=1)
+PAN = [("idh", "IDH", "puntos (0 a 100)", 100, (-10, 18), [-10, -5, 0, 5, 10], 0),
+       ("esperanza_vida", "Esperanza de vida", "años", 1, (-3, 2.6), [-3, -2, -1, 0, 1, 2], 1),
+       ("anios_educacion", "Años de educación", "años", 1, (-2.5, 3.6), [-2, -1, 0, 1, 2], 1),
+       ("ingreso_pc", "Ingreso por persona", "soles al mes", 1, (-250, 420), [-200, -100, 0, 100, 200], 0)]
+for ax, (v, etq, unidad, k, xl, xt, dec) in zip(axs, PAN):
+    ax.axhspan(2.1, 6.55, color="#f7f7f7", zorder=0)
+    ax.axvline(0, color=CERO, lw=1)
     for y, (comp, g, _) in zip(ys, FIL):
         r = r24[(r24.comparacion == comp) & (r24.variable == v) & (r24.grupo == g)].iloc[0]
-        sig = r.p_valor < 0.05
         dd, lo, hi = r.dif_mismo_departamento * k, r.ic_inf * k, r.ic_sup * k
-        ax.hlines(y, lo, hi, color=COL[g], lw=2.2, alpha=0.5)
-        ax.scatter(dd, y, s=75, color=COL[g], alpha=1 if sig else 0.45, edgecolor="white", lw=1.2, zorder=3)
-        txt = (f"{dd:+.0f}" if abs(dd) >= 10 or v == "idh" else f"{dd:+.1f}").replace(".", ",")
-        txt = "0" if txt in ("+0", "-0", "+0,0", "-0,0") else txt
-        ax.text(dd, y + 0.3, txt + ("*" if sig else ""), ha="center", fontsize=10,
-                color=TXT if sig else TXT2, fontweight="bold" if sig else "normal")
-    ax.set_title(etq, fontsize=12, fontweight="bold", loc="left")
-    ax.set_xlim(*xl); ax.grid(axis="x", color=GRID); ax.set_axisbelow(True); ax.tick_params(axis="x", labelsize=9)
-axs[0].set_yticks(ys, [n for _, _, n in FIL]); axs[0].set_ylim(0, 6.3)
-fig.suptitle("Índice de Desarrollo Humano oficial (PNUD 2024): el oro informal se queda atrás",
-             x=0.01, ha="left", y=0.99, fontsize=15, fontweight="bold")
-fig.text(0.01, 0.915, "Diferencia frente a distritos sin minería del mismo departamento, ponderada por población. Cubre todos los "
-         "distritos (no es una encuesta). Sin Lima Metropolitana ni Callao;\nlas dos filas de abajo son los casos emblemáticos, "
-         "sin las ciudades de Cajamarca y Puerto Maldonado. * = diferencia clara; línea = intervalo 95 %.",
-         fontsize=9.5, color=TXT2, va="top")
-fig.subplots_adjust(top=0.78, bottom=0.12, left=0.15, right=0.99, wspace=0.12)
-fig.text(0.01, 0.015, "Fuente: PNUD Perú, Informe sobre Desarrollo Humano 2025, Anexo 1 (IDH distrital 2017-2024); MINEM; INGEMMET.",
-         fontsize=8, color=TXT2)
-fig.savefig(RAIZ / "figuras" / "08_idh_pnud.png", dpi=200); plt.close(fig)
+        valor_y_ic(ax, y, dd, lo, hi, COLOR[g], r.p_valor < 0.05, num(dd, dec, True), (xl[1] - xl[0]) * 0.02)
+    ax.set_title(etq, fontsize=13 if v == "idh" else 12.5)
+    ax.set_xlim(*xl); ax.set_xticks(xt); coma(ax); ax.grid(axis="x", color=GRID); ax.set_axisbelow(True)
+    ax.text(0.5, -0.11, unidad, transform=ax.transAxes, ha="center", fontsize=10, color=TXT2)
+axs[0].set_yticks(ys, [n for _, _, n in FIL]); axs[0].set_ylim(0, 6.55)
+axs[0].text(-0.02, 6.12, "GRUPOS DE DISTRITOS", transform=axs[0].get_yaxis_transform(), ha="right", va="bottom",
+            fontsize=9.5, color=TXT2, fontweight="bold")
+axs[0].text(-0.02, 2.12, "CASOS EMBLEMÁTICOS", transform=axs[0].get_yaxis_transform(), ha="right", va="bottom",
+            fontsize=9.5, color=TXT2, fontweight="bold")
+titulos(fig, "Índice de Desarrollo Humano oficial (PNUD 2024): el oro informal se queda atrás",
+        "Diferencia frente a distritos sin minería del mismo departamento, ponderada por población. Cubre todos los distritos "
+        "(no es una\nencuesta), pero es una estimación modelada del PNUD. Línea = intervalo 95 %; * = diferencia clara.")
+margenes(fig, 1.6, 1.0, izq=0.14, der=0.99, wspace=0.1)
+fuente(fig, "Sin Lima Metropolitana ni Callao; los casos emblemáticos, sin las ciudades de Cajamarca y Puerto Maldonado. "
+       "Fuente: PNUD Perú, Informe sobre Desarrollo Humano 2025, Anexo 1 (IDH distrital 2017-2024); MINEM; INGEMMET.")
+fig.savefig(RAIZ / "figuras" / "08_idh_pnud.png"); plt.close(fig)

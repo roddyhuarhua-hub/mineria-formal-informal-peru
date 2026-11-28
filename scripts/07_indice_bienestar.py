@@ -73,46 +73,39 @@ pd.set_option("display.width", 220)
 print(R.pivot_table(index=["comparacion", "dimension"], columns="grupo", values="txt", aggfunc="first").to_string())
 
 # ---------- Figura ----------
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-TXT, TXT2, GRID = "#191919", "#666666", "#e6e6e6"
-COL = {"Solo formal": "#257de0", "Solo informal": "#f47230", "Formal + informal": "#00b894",
-       "Gran minería": "#257de0", "Oro informal": "#f47230"}
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "axes.spines.top": False,
-                     "axes.spines.right": False, "axes.spines.left": False, "axes.edgecolor": GRID,
-                     "xtick.color": TXT2, "ytick.color": TXT, "ytick.major.size": 0})
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _estilo import plt, TXT, TXT2, GRID, CERO, COLOR, num, coma, titulos, fuente, margenes, valor_y_ic
 FIL = [("grupos", "Solo formal"), ("grupos", "Solo informal"), ("grupos", "Formal + informal"),
        ("casos", "Gran minería"), ("casos", "Oro informal")]
 NOM = {"Solo formal": "Solo formal (41 distritos)", "Solo informal": "Solo informal (235)",
-       "Formal + informal": "Formal + informal (47)", "Gran minería": "Gran minería: 9 sedes",
-       "Oro informal": "Oro informal: 20 distritos"}
+       "Formal + informal": "Formal + informal (47)", "Gran minería": "Gran minería (9 sedes)",
+       "Oro informal": "Oro informal (20 distritos)"}
 DIMS = ["Índice de bienestar", "Educación", "Salud (seguro)", "Vivienda", "Ingreso"]
-fig, axs = plt.subplots(1, 5, figsize=(15, 5.6), sharey=True)
+fig, axs = plt.subplots(1, 5, figsize=(16, 6.4), sharey=True)
 ys = np.array([5.6, 4.6, 3.6, 1.6, 0.6])
 for ax, dim in zip(axs, DIMS):
-    ax.axvline(0, color="#999999", lw=1)
-    ax.axhspan(2.4, 2.8, color="white")
+    ax.axhspan(2.1, 6.55, color="#f7f7f7", zorder=0)
+    ax.axvline(0, color=CERO, lw=1)
     for y, (comp, g) in zip(ys, FIL):
         r = R[(R.comparacion == comp) & (R.dimension == dim) & (R.grupo == g)].iloc[0]
-        sig = r.p_valor < 0.05
         d, lo, hi = r.diferencia_zonas_parecidas * 100, r.ic_inf * 100, r.ic_sup * 100
-        ax.hlines(y, lo, hi, color=COL[g], lw=2.2, alpha=0.5)
-        ax.scatter(d, y, s=70, color=COL[g], alpha=1 if sig else 0.45, edgecolor="white", lw=1.2, zorder=3)
-        ax.text(d, y + 0.28, f"{d:+.0f}".replace("+0", "0").replace("-0", "0") + ("*" if sig else ""),
-                ha="center", fontsize=10, color=TXT if sig else TXT2, fontweight="bold" if sig else "normal")
-    ax.set_title(dim, fontsize=12, fontweight="bold", loc="left")
-    ax.set_xlim(-20, 12); ax.grid(axis="x", color=GRID); ax.set_axisbelow(True)
-    ax.tick_params(axis="x", labelsize=9)
-axs[0].set_yticks(ys, [NOM[g] for _, g in FIL])
-axs[0].set_ylim(0, 6.3)
-fig.text(0.01, 0.075, "Las dos filas de abajo son los casos emblemáticos (sin las ciudades de Cajamarca y Puerto Maldonado).", fontsize=9, color=TXT2)
-fig.suptitle("El desarrollo no es solo ingreso: un índice de bienestar con 4 dimensiones", x=0.01, ha="left",
-             y=0.99, fontsize=15, fontweight="bold")
-fig.text(0.01, 0.915, "Diferencia frente a distritos sin minería de zonas parecidas, en puntos de un índice de 0 a 100. "
-         "Inspirado en el IDH (media geométrica de dimensiones), pero no es el IDH oficial:\nla salud se mide con el acceso a "
-         "seguro porque la ENAHO no tiene esperanza de vida. Sin Lima ni Callao. * = diferencia clara; línea = intervalo 95 %.",
-         fontsize=9.5, color=TXT2, va="top")
-fig.subplots_adjust(top=0.78, bottom=0.14, left=0.15, right=0.99, wspace=0.12)
-fig.text(0.01, 0.015, "Fuente: INEI, ENAHO 2022-2024 (87 374 hogares fuera de Lima); MINEM; INGEMMET (REINFO).", fontsize=8, color=TXT2)
-fig.savefig(RAIZ / "figuras" / "07_indice_bienestar.png", dpi=200); plt.close(fig)
+        valor_y_ic(ax, y, d, lo, max(lo, min(hi, 13)), COLOR[g], r.p_valor < 0.05, num(d, 0, True), 0.8)
+    ax.set_title(dim, fontsize=13 if dim == DIMS[0] else 12.5)
+    ax.set_xlim(-21, 19); ax.set_xticks([-20, -10, 0, 10]); coma(ax)
+    ax.grid(axis="x", color=GRID); ax.set_axisbelow(True)
+axs[0].set_yticks(ys, [NOM[g] for _, g in FIL]); axs[0].set_ylim(0, 6.55)
+axs[0].text(-0.02, 6.12, "GRUPOS DE DISTRITOS", transform=axs[0].get_yaxis_transform(), ha="right", va="bottom",
+            fontsize=9.5, color=TXT2, fontweight="bold")
+axs[0].text(-0.02, 2.12, "CASOS EMBLEMÁTICOS", transform=axs[0].get_yaxis_transform(), ha="right", va="bottom",
+            fontsize=9.5, color=TXT2, fontweight="bold")
+for a_ in axs:
+    a_.text(0.5, -0.11, "puntos (0 a 100)", transform=a_.transAxes, ha="center", fontsize=10, color=TXT2)
+titulos(fig, "El desarrollo no es solo ingreso: un índice de bienestar con 4 dimensiones",
+        "Diferencia frente a distritos sin minería de zonas parecidas. Inspirado en el IDH (media geométrica), pero no es el IDH "
+        "oficial: la salud\nse mide con el acceso a seguro porque la ENAHO no tiene esperanza de vida. Línea = intervalo 95 %; "
+        "* = diferencia clara.")
+margenes(fig, 1.6, 1.0, izq=0.14, der=0.99, wspace=0.1)
+fuente(fig, "Sin Lima ni Callao; los casos emblemáticos, sin las ciudades de Cajamarca y Puerto Maldonado. "
+       "Fuente: INEI, ENAHO 2022-2024 (87 374 hogares fuera de Lima); MINEM; INGEMMET (REINFO).")
+fig.savefig(RAIZ / "figuras" / "07_indice_bienestar.png"); plt.close(fig)
